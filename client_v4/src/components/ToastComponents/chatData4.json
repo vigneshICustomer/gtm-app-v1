@@ -1,0 +1,19 @@
+[
+    {
+      "label": "$",
+      "restaurants": 15
+    },
+    {
+      "label": "$$",
+      "restaurants": 25
+    },
+    {
+      "label": "$$$",
+      "restaurants": 10
+    },
+    {
+      "label": "$$$$",
+      "restaurants": 5
+    }
+  ]
+  

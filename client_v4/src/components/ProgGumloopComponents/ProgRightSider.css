@@ -1,0 +1,41 @@
+.right-sider {
+  position: absolute;
+  top: 25%;
+  right: 0;
+  width: 300px;
+  height: 70%;
+  /* background: #f0f0f0; */
+  border: 1px solid #ccc;
+  border-right: 0;
+  overflow-y: auto;
+  transition: width 0.3s;
+}
+
+.right-sider.collapsed {
+  width: 0px;
+  border: 0;
+}
+
+.toggle-button {
+  position: absolute;
+  left: 0px;
+  top: 10px;
+  width: 50px;
+  height: 30px;
+  z-index: 50;
+}
+
+.sider-content {
+  padding: 20px;
+}
+
+.sider-content .process {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.sider-content .process.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

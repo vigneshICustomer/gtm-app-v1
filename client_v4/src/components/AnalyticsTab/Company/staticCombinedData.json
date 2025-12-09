@@ -1,0 +1,50 @@
+{
+  "Direct": {
+    "MQL": { "convRate": "26.57%", "cpa": "$0" },
+    "SQL": { "convRate": "39.86%", "cpa": "$0" },
+    "Opportunity": { "convRate": "50.09%", "cpa": "$0" },
+    "Closed Won": { "convRate": "30.75%", "cpa": "$0" }
+  },
+  "Events": {
+    "MQL": { "convRate": "24.89%", "cpa": "$253,752.47" },
+    "SQL": { "convRate": "38.01%", "cpa": "$253,752.47" },
+    "Opportunity": { "convRate": "49.35%", "cpa": "$253,752.47" },
+    "Closed Won": { "convRate": "30.77%", "cpa": "$253,752.47" }
+  },
+  "G2": {
+    "MQL": { "convRate": "24.07%", "cpa": "$37,866" },
+    "SQL": { "convRate": "38.35%", "cpa": "$37,866" },
+    "Opportunity": { "convRate": "49.61%", "cpa": "$37,866" },
+    "Closed Won": { "convRate": "31.12%", "cpa": "$37,866" }
+  },
+  "Google Ads": {
+    "MQL": { "convRate": "24.32%", "cpa": "$29,606.09" },
+    "SQL": { "convRate": "38.27%", "cpa": "$29,606.09" },
+    "Opportunity": { "convRate": "49.51%", "cpa": "$29,606.09" },
+    "Closed Won": { "convRate": "30.99%", "cpa": "$29,606.09" }
+  },
+  "LinkedIn": {
+    "MQL": { "convRate": "23.76%", "cpa": "$33,532.64" },
+    "SQL": { "convRate": "37.07%", "cpa": "$33,532.64" },
+    "Opportunity": { "convRate": "49.45%", "cpa": "$33,532.64" },
+    "Closed Won": { "convRate": "31.01%", "cpa": "$33,532.64" }
+  },
+  "Meta": {
+    "MQL": { "convRate": "18.74%", "cpa": "$36,426" },
+    "SQL": { "convRate": "34.94%", "cpa": "$36,426" },
+    "Opportunity": { "convRate": "46.08%", "cpa": "$36,426" },
+    "Closed Won": { "convRate": "29.06%", "cpa": "$36,426" }
+  },
+  "Organic": {
+    "MQL": { "convRate": "18.60%", "cpa": "$0" },
+    "SQL": { "convRate": "34.87%", "cpa": "$0" },
+    "Opportunity": { "convRate": "45.90%", "cpa": "$0" },
+    "Closed Won": { "convRate": "29.24%", "cpa": "$0" }
+  },
+  "Organic Search": {
+    "MQL": { "convRate": "23.45%", "cpa": "$0" },
+    "SQL": { "convRate": "37.01%", "cpa": "$0" },
+    "Opportunity": { "convRate": "48.06%", "cpa": "$0" },
+    "Closed Won": { "convRate": "31.02%", "cpa": "$0" }
+  }
+}

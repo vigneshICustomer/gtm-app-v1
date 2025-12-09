@@ -1,0 +1,4 @@
+.extendSearch > .ant-input-wrapper > .ant-input-affix-wrapper-focused,
+.extendSearch > .ant-input-wrapper > .ant-input-affix-wrapper:hover {
+    border-color: #2966BC !important;
+}

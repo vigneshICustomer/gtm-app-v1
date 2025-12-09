@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: gtmcapp-backend
+    ports:
+      - "3004:3004"
+    environment:
+      - NODE_ENV=development
+      - PORT=3004
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    restart: unless-stopped
+    networks:
+      - gtmcapp-network
+
+  frontend:
+    build:
+      context: ./client_v4
+      dockerfile: Dockerfile
+    container_name: gtmcapp-frontend
+    ports:
+      - "3003:3003"
+    environment:
+      - VITE_BACKEND_URL=http://localhost:3004
+    volumes:
+      - ./client_v4:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - gtmcapp-network
+
+networks:
+  gtmcapp-network:
+    driver: bridge

@@ -1,0 +1,7 @@
+node_modules
+backend/public/storage/*
+/backend/public/storage/*
+/logs/
+Dockerfile
+package-lock.json
+environments

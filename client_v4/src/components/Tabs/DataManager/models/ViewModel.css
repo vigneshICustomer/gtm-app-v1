@@ -1,0 +1,79 @@
+/* Table styles */
+.view-model-table .ant-table {
+  border: 1px solid #f0f0f0;
+}
+
+.view-model-table .ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 500;
+  padding: 12px 16px;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f0f0;
+  white-space: nowrap;
+}
+
+.view-model-table .ant-table-tbody > tr > td {
+  padding: 8px 16px;
+  height: 48px;
+  font-size: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.view-model-table .ant-table-tbody > tr:hover > td {
+  background: #fafafa;
+}
+
+/* Cell content styles */
+.table-cell-content {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+/* Zebra striping */
+.view-model-table .ant-table-tbody > tr:nth-child(even) > td {
+  background-color: #fafafa;
+}
+
+.view-model-table .ant-table-tbody > tr:nth-child(even):hover > td {
+  background-color: #f5f5f5;
+}
+
+/* Tag styles */
+.view-model-table .ant-tag {
+  margin: 0;
+  font-size: 12px;
+}
+
+/* Avatar styles */
+.view-model-table .ant-avatar {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+/* Remove scrollbars from cells */
+.view-model-table .ant-table-cell {
+  overflow: visible !important;
+}
+
+/* Table header alignment */
+.view-model-table .ant-table-thead > tr > th {
+  text-align: left;
+}
+
+/* Card styles */
+.view-model-card {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  border-radius: 4px;
+}
+
+/* Button styles */
+.view-model-button {
+  border-radius: 4px;
+  font-size: 12px;
+  height: 32px;
+  padding: 0 16px;
+}

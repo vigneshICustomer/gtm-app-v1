@@ -1,0 +1,82 @@
+[
+  {
+    "label": "2.5 - 2.6",
+    "restaurants": 1
+  },
+  {
+    "label": "2.6 - 2.7",
+    "restaurants": 0
+  },
+  {
+    "label": "2.7 - 2.9",
+    "restaurants": 3
+  },
+  {
+    "label": "2.9 - 3.0",
+    "restaurants": 3
+  },
+  {
+    "label": "3.0 - 3.1",
+    "restaurants": 7
+  },
+  {
+    "label": "3.1 - 3.2",
+    "restaurants": 4
+  },
+  {
+    "label": "3.2 - 3.4",
+    "restaurants": 3
+  },
+  {
+    "label": "3.4 - 3.5",
+    "restaurants": 2
+  },
+  {
+    "label": "3.5 - 3.6",
+    "restaurants": 13
+  },
+  {
+    "label": "3.6 - 3.7",
+    "restaurants": 8
+  },
+  {
+    "label": "3.7 - 3.9",
+    "restaurants": 12
+  },
+  {
+    "label": "3.9 - 4.0",
+    "restaurants": 4
+  },
+  {
+    "label": "4.0 - 4.1",
+    "restaurants": 19
+  },
+  {
+    "label": "4.1 - 4.2",
+    "restaurants": 6
+  },
+  {
+    "label": "4.2 - 4.4",
+    "restaurants": 7
+  },
+  {
+    "label": "4.4 - 4.5",
+    "restaurants": 7
+  },
+  {
+    "label": "4.5 - 4.6",
+    "restaurants": 2
+  },
+  {
+    "label": "4.6 - 4.7",
+    "restaurants": 1
+  },
+  {
+    "label": "4.7 - 4.9",
+    "restaurants": 2
+  },
+  {
+    "label": "4.9 - 5.0",
+    "restaurants": 2
+  }
+]

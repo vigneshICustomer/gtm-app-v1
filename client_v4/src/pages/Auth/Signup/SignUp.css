@@ -1,0 +1,43 @@
+.ant-form-item-explain {
+    text-align: start;
+}
+
+.mainClass {
+    overflow: auto !important;
+}
+
+.signup-input-btn button {
+    background-color: #2966BC !important;
+    color: white !important;
+    font-size: 14px;
+}
+
+.signup-input-btn button:hover {
+    box-shadow: 0 20px 27px rgb(0 0 0 / 20%);
+}
+
+#email_help{
+    margin-bottom: 1rem;
+}
+
+
+.ant-form-item-control:has( .ant-form-item-explain){
+    padding-bottom: 2.5rem !important;
+}
+
+
+#password_help > *{
+    display: none;
+}
+
+#password_help > :first-child{
+    display: flex;
+}
+
+#email_help > *{
+    display: none;
+}
+
+#email_help > :first-child{
+    display: flex;
+}

@@ -1,0 +1,39 @@
+/* .header{
+    height: 2.75rem;
+    background: #609da1;
+    padding: 0.5rem 0rem;
+    border-radius: 25px;
+} */
+
+.header {
+    height: 4.75rem; /* Increased height for better visibility */
+    background: white; /* Gradient background */
+    padding: 0.5rem 1rem; /* Increased padding */
+    box-shadow: 2px 1px 2px rgba(0, 0, 0, 0.1); /* Drop shadow for depth */
+    position: fixed;
+    z-index: 1;
+    width: 100%
+  }
+
+  .chat-history-toggle {
+    /* margin-left: 5px; */
+    font-size: 15px;
+    align-self: center;
+  }
+
+  .resize-handle {
+    width: 3px;
+    background-color: #E9EDF1;
+    cursor: col-resize;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+  }
+
+  body.resizing {
+    user-select: none;
+    cursor: col-resize;
+  }
+  

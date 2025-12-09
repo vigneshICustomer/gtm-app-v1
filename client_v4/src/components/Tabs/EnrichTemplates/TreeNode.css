@@ -1,0 +1,15 @@
+.e-treeview .e-checkbox-wrapper .e-frame {
+    border-color: #0e141b !important; 
+    background-color: white !important; 
+}
+
+
+.e-treeview .e-checkbox-wrapper .e-check {
+    background-color: #2966BD !important; 
+    border-color: #2966BD !important; 
+}
+
+.e-treeview .e-list-item.e-active>.e-text-content .e-list-text {
+    color: #2966BD !important;
+    font-weight: bold;
+}

@@ -1,0 +1,498 @@
+{
+  "Direct": {
+    "July": {
+      "MQL": 24.3,
+      "SQL": 39.8,
+      "Opportunity": 50.2,
+      "Closed Won": 29.8
+    },
+    "August": {
+      "MQL": 27.1,
+      "SQL": 41.0,
+      "Opportunity": 48.7,
+      "Closed Won": 32.3
+    },
+    "September": {
+      "MQL": 26.4,
+      "SQL": 39.2,
+      "Opportunity": 51.1,
+      "Closed Won": 31.0
+    },
+    "October": {
+      "MQL": 28.3,
+      "SQL": 40.6,
+      "Opportunity": 49.2,
+      "Closed Won": 33.0
+    },
+    "November": {
+      "MQL": 25.9,
+      "SQL": 38.1,
+      "Opportunity": 50.4,
+      "Closed Won": 30.6
+    },
+    "December": {
+      "MQL": 29.0,
+      "SQL": 42.3,
+      "Opportunity": 51.5,
+      "Closed Won": 34.4
+    },
+    "January": {
+      "MQL": 31.4,
+      "SQL": 43.5,
+      "Opportunity": 54.2,
+      "Closed Won": 35.8
+    },
+    "February": {
+      "MQL": 28.9,
+      "SQL": 40.2,
+      "Opportunity": 52.3,
+      "Closed Won": 34.0
+    },
+    "March": {
+      "MQL": 27.5,
+      "SQL": 37.6,
+      "Opportunity": 50.0,
+      "Closed Won": 32.5
+    },
+    "April": {
+      "MQL": 26.2,
+      "SQL": 38.3,
+      "Opportunity": 51.1,
+      "Closed Won": 33.4
+    }
+  },
+  "Events": {
+    "July": {
+      "MQL": 22.1,
+      "SQL": 38.2,
+      "Opportunity": 48.1,
+      "Closed Won": 29.0
+    },
+    "August": {
+      "MQL": 25.5,
+      "SQL": 36.8,
+      "Opportunity": 47.3,
+      "Closed Won": 30.2
+    },
+    "September": {
+      "MQL": 24.9,
+      "SQL": 39.6,
+      "Opportunity": 50.7,
+      "Closed Won": 31.7
+    },
+    "October": {
+      "MQL": 26.3,
+      "SQL": 41.0,
+      "Opportunity": 48.0,
+      "Closed Won": 32.1
+    },
+    "November": {
+      "MQL": 23.5,
+      "SQL": 37.1,
+      "Opportunity": 49.5,
+      "Closed Won": 30.4
+    },
+    "December": {
+      "MQL": 27.2,
+      "SQL": 40.2,
+      "Opportunity": 52.4,
+      "Closed Won": 33.0
+    },
+    "January": {
+      "MQL": 29.6,
+      "SQL": 42.6,
+      "Opportunity": 54.3,
+      "Closed Won": 34.7
+    },
+    "February": {
+      "MQL": 26.0,
+      "SQL": 38.3,
+      "Opportunity": 50.4,
+      "Closed Won": 32.0
+    },
+    "March": {
+      "MQL": 25.1,
+      "SQL": 37.5,
+      "Opportunity": 49.0,
+      "Closed Won": 31.2
+    },
+    "April": {
+      "MQL": 24.0,
+      "SQL": 36.2,
+      "Opportunity": 50.1,
+      "Closed Won": 32.5
+    }
+  },
+  "G2": {
+    "July": {
+      "MQL": 21.7,
+      "SQL": 37.3,
+      "Opportunity": 47.8,
+      "Closed Won": 28.2
+    },
+    "August": {
+      "MQL": 24.5,
+      "SQL": 36.0,
+      "Opportunity": 45.9,
+      "Closed Won": 29.7
+    },
+    "September": {
+      "MQL": 23.4,
+      "SQL": 38.9,
+      "Opportunity": 49.1,
+      "Closed Won": 31.1
+    },
+    "October": {
+      "MQL": 25.6,
+      "SQL": 40.0,
+      "Opportunity": 46.8,
+      "Closed Won": 30.8
+    },
+    "November": {
+      "MQL": 22.0,
+      "SQL": 37.5,
+      "Opportunity": 50.0,
+      "Closed Won": 29.4
+    },
+    "December": {
+      "MQL": 26.2,
+      "SQL": 39.4,
+      "Opportunity": 52.5,
+      "Closed Won": 32.4
+    },
+    "January": {
+      "MQL": 28.4,
+      "SQL": 41.0,
+      "Opportunity": 53.7,
+      "Closed Won": 33.5
+    },
+    "February": {
+      "MQL": 25.8,
+      "SQL": 38.5,
+      "Opportunity": 50.2,
+      "Closed Won": 31.6
+    },
+    "March": {
+      "MQL": 24.3,
+      "SQL": 37.0,
+      "Opportunity": 48.6,
+      "Closed Won": 30.5
+    },
+    "April": {
+      "MQL": 23.1,
+      "SQL": 35.9,
+      "Opportunity": 49.3,
+      "Closed Won": 32.0
+    }
+  },
+  "Google Ads": {
+    "July": {
+      "MQL": 23.9,
+      "SQL": 38.4,
+      "Opportunity": 48.5,
+      "Closed Won": 29.3
+    },
+    "August": {
+      "MQL": 26.2,
+      "SQL": 36.6,
+      "Opportunity": 47.0,
+      "Closed Won": 30.6
+    },
+    "September": {
+      "MQL": 25.3,
+      "SQL": 39.0,
+      "Opportunity": 50.3,
+      "Closed Won": 31.5
+    },
+    "October": {
+      "MQL": 27.0,
+      "SQL": 40.5,
+      "Opportunity": 47.5,
+      "Closed Won": 32.0
+    },
+    "November": {
+      "MQL": 24.1,
+      "SQL": 36.9,
+      "Opportunity": 49.8,
+      "Closed Won": 30.3
+    },
+    "December": {
+      "MQL": 28.2,
+      "SQL": 41.4,
+      "Opportunity": 52.6,
+      "Closed Won": 33.2
+    },
+    "January": {
+      "MQL": 30.5,
+      "SQL": 43.0,
+      "Opportunity": 54.8,
+      "Closed Won": 34.9
+    },
+    "February": {
+      "MQL": 27.7,
+      "SQL": 39.8,
+      "Opportunity": 51.0,
+      "Closed Won": 32.2
+    },
+    "March": {
+      "MQL": 26.3,
+      "SQL": 38.3,
+      "Opportunity": 49.4,
+      "Closed Won": 31.0
+    },
+    "April": {
+      "MQL": 25.1,
+      "SQL": 37.2,
+      "Opportunity": 50.2,
+      "Closed Won": 32.3
+    }
+  },
+  "LinkedIn": {
+    "July": {
+      "MQL": 22.9,
+      "SQL": 36.4,
+      "Opportunity": 46.9,
+      "Closed Won": 28.1
+    },
+    "August": {
+      "MQL": 25.1,
+      "SQL": 35.5,
+      "Opportunity": 45.8,
+      "Closed Won": 29.4
+    },
+    "September": {
+      "MQL": 24.3,
+      "SQL": 37.8,
+      "Opportunity": 49.4,
+      "Closed Won": 30.8
+    },
+    "October": {
+      "MQL": 26.1,
+      "SQL": 39.1,
+      "Opportunity": 47.3,
+      "Closed Won": 31.2
+    },
+    "November": {
+      "MQL": 23.0,
+      "SQL": 36.0,
+      "Opportunity": 48.9,
+      "Closed Won": 29.5
+    },
+    "December": {
+      "MQL": 27.5,
+      "SQL": 40.0,
+      "Opportunity": 51.1,
+      "Closed Won": 32.1
+    },
+    "January": {
+      "MQL": 29.7,
+      "SQL": 42.1,
+      "Opportunity": 53.3,
+      "Closed Won": 33.7
+    },
+    "February": {
+      "MQL": 26.8,
+      "SQL": 39.3,
+      "Opportunity": 50.6,
+      "Closed Won": 31.9
+    },
+    "March": {
+      "MQL": 25.4,
+      "SQL": 37.5,
+      "Opportunity": 48.8,
+      "Closed Won": 30.9
+    },
+    "April": {
+      "MQL": 24.2,
+      "SQL": 36.4,
+      "Opportunity": 49.7,
+      "Closed Won": 32.0
+    }
+  },
+  "Meta": {
+    "July": {
+      "MQL": 15.5,
+      "SQL": 34.0,
+      "Opportunity": 46.0,
+      "Closed Won": 28.1
+    },
+    "August": {
+      "MQL": 18.2,
+      "SQL": 35.3,
+      "Opportunity": 44.5,
+      "Closed Won": 29.2
+    },
+    "September": {
+      "MQL": 17.6,
+      "SQL": 36.8,
+      "Opportunity": 48.3,
+      "Closed Won": 30.5
+    },
+    "October": {
+      "MQL": 19.3,
+      "SQL": 37.6,
+      "Opportunity": 47.1,
+      "Closed Won": 31.0
+    },
+    "November": {
+      "MQL": 16.9,
+      "SQL": 35.4,
+      "Opportunity": 48.8,
+      "Closed Won": 29.3
+    },
+    "December": {
+      "MQL": 20.4,
+      "SQL": 38.5,
+      "Opportunity": 51.0,
+      "Closed Won": 32.0
+    },
+    "January": {
+      "MQL": 22.5,
+      "SQL": 40.1,
+      "Opportunity": 52.7,
+      "Closed Won": 33.2
+    },
+    "February": {
+      "MQL": 19.8,
+      "SQL": 38.2,
+      "Opportunity": 50.0,
+      "Closed Won": 31.3
+    },
+    "March": {
+      "MQL": 18.3,
+      "SQL": 37.0,
+      "Opportunity": 48.9,
+      "Closed Won": 30.4
+    },
+    "April": {
+      "MQL": 17.1,
+      "SQL": 36.3,
+      "Opportunity": 47.5,
+      "Closed Won": 30.9
+    }
+  },
+  "Organic": {
+    "July": {
+      "MQL": 15.2,
+      "SQL": 34.8,
+      "Opportunity": 46.3,
+      "Closed Won": 28.2
+    },
+    "August": {
+      "MQL": 18.9,
+      "SQL": 36.2,
+      "Opportunity": 45.5,
+      "Closed Won": 29.8
+    },
+    "September": {
+      "MQL": 17.3,
+      "SQL": 37.9,
+      "Opportunity": 49.0,
+      "Closed Won": 30.7
+    },
+    "October": {
+      "MQL": 19.5,
+      "SQL": 38.7,
+      "Opportunity": 47.6,
+      "Closed Won": 31.2
+    },
+    "November": {
+      "MQL": 16.7,
+      "SQL": 36.4,
+      "Opportunity": 48.1,
+      "Closed Won": 30.0
+    },
+    "December": {
+      "MQL": 20.1,
+      "SQL": 39.6,
+      "Opportunity": 50.4,
+      "Closed Won": 32.2
+    },
+    "January": {
+      "MQL": 22.3,
+      "SQL": 41.7,
+      "Opportunity": 52.9,
+      "Closed Won": 33.9
+    },
+    "February": {
+      "MQL": 19.7,
+      "SQL": 39.0,
+      "Opportunity": 49.5,
+      "Closed Won": 31.4
+    },
+    "March": {
+      "MQL": 18.4,
+      "SQL": 37.2,
+      "Opportunity": 48.7,
+      "Closed Won": 30.8
+    },
+    "April": {
+      "MQL": 17.3,
+      "SQL": 36.0,
+      "Opportunity": 47.3,
+      "Closed Won": 30.0
+    }
+  },
+  "Organic Search": {
+    "July": {
+      "MQL": 23.3,
+      "SQL": 37.1,
+      "Opportunity": 48.2,
+      "Closed Won": 28.7
+    },
+    "August": {
+      "MQL": 25.8,
+      "SQL": 38.4,
+      "Opportunity": 47.0,
+      "Closed Won": 29.6
+    },
+    "September": {
+      "MQL": 24.7,
+      "SQL": 39.5,
+      "Opportunity": 49.3,
+      "Closed Won": 30.3
+    },
+    "October": {
+      "MQL": 26.9,
+      "SQL": 40.7,
+      "Opportunity": 48.1,
+      "Closed Won": 31.4
+    },
+    "November": {
+      "MQL": 23.5,
+      "SQL": 38.0,
+      "Opportunity": 49.2,
+      "Closed Won": 29.8
+    },
+    "December": {
+      "MQL": 27.6,
+      "SQL": 41.1,
+      "Opportunity": 51.6,
+      "Closed Won": 32.9
+    },
+    "January": {
+      "MQL": 29.8,
+      "SQL": 43.4,
+      "Opportunity": 53.9,
+      "Closed Won": 34.2
+    },
+    "February": {
+      "MQL": 27.1,
+      "SQL": 40.3,
+      "Opportunity": 51.2,
+      "Closed Won": 32.0
+    },
+    "March": {
+      "MQL": 25.8,
+      "SQL": 39.0,
+      "Opportunity": 49.6,
+      "Closed Won": 31.5
+    },
+    "April": {
+      "MQL": 24.6,
+      "SQL": 37.8,
+      "Opportunity": 48.4,
+      "Closed Won": 30.7
+    }
+  }
+}

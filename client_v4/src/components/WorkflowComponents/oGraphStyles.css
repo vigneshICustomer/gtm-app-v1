@@ -1,0 +1,23 @@
+.purple-champion-custom-spin .ant-spin-dot-item {
+  background-color: #722ED1 !important;
+}
+
+.primary-champion-custom-spin .ant-spin-dot-item {
+  background-color: #2966BC !important;
+}
+
+.green-champion-custom-spin .ant-spin-dot-item {
+  background-color: #16A34A !important;
+}
+
+.orange-champion-custom-spin .ant-spin-dot-item {
+  background-color: #9F7E16 !important;
+}
+
+.alert-champion-custom-spin .ant-spin-dot-item {
+  background-color: #16163FD9 !important;
+}
+
+.ai-champion-custom-spin .ant-spin-dot-item {
+  background-color: #0A1128 !important;
+}

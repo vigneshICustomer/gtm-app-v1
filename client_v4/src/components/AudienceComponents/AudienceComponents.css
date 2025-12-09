@@ -1,0 +1,192 @@
+.audienceCard {
+    margin-left: 24px;
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.audienceCard .ant-card-body {
+    padding: 24px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.stats-container {
+    display: flex;
+    gap: 48px;
+    padding: 16px 0;
+    flex-shrink: 0;
+}
+
+.stat-item {
+    text-align: center;
+    min-width: 100px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2966BC;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.45);
+    margin-top: 4px;
+}
+
+.actions-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-shrink: 0;
+}
+
+.search-filter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 0;
+    flex-shrink: 0;
+}
+
+.search-input {
+    width: 300px;
+}
+
+.section-title {
+    font-size: 18px;
+    color: #8EA9D0;
+    margin: 16px 0;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.table-container {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.segment-table {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.segment-table .ant-table-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.segment-table .ant-spin-nested-loading {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.segment-table .ant-spin-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.segment-table .ant-table {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.segment-table .ant-table-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.segment-table .ant-table-header {
+    flex-shrink: 0;
+}
+
+.segment-table .ant-table-body {
+    height: 100%;
+    overflow-y: auto !important;
+}
+
+.segment-table .ant-pagination {
+    flex-shrink: 0;
+    position: sticky;
+    bottom: 0;
+    background: white;
+    padding: 16px 0;
+    margin: 0 !important;
+    border-top: 1px solid #f0f0f0;
+    z-index: 1;
+}
+
+.segment-table .ant-table-thead > tr > th {
+    background-color: #f8f9fa;
+    color: #8EA9D0;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.segment-table .ant-table-tbody > tr > td {
+    padding: 16px 8px;
+}
+
+.main-container {
+    padding: 24px;
+    display: flex;
+    gap: 24px;
+    height: calc(100vh - 64px);
+    overflow: hidden;
+}
+
+.navigation-container {
+    flex-shrink: 0;
+}
+
+.content-container {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.header-title {
+    color: #8EA9D0;
+    font-size: 18px;
+    margin-bottom: 24px;
+    padding-left: 24px;
+    flex-shrink: 0;
+}
+
+.new-segment-button {
+    background-color: #2966BC;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.new-segment-button:hover {
+    background-color: #1e4c8f;
+}

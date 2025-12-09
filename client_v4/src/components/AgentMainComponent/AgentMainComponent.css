@@ -1,0 +1,4 @@
+.ant-select-selection-placeholder {
+    color: #555 !important; /* Adjust this color to your preferred shade */
+    opacity: 1 !important;  /* Ensure the color appears as specified */
+  }

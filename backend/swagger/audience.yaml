@@ -1,0 +1,1212 @@
+tags:
+  - name: Audience
+    description: Audience functionality including filters, folders, segments, integrations, and data operations
+
+components:
+  responses:
+    UnauthorizedError:
+      description: Unauthorized access or invalid request
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Unauthorized access or invalid credentials
+
+    NotFoundError:
+      description: Requested resource not found
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Resource not found
+
+    ServerError:
+      description: Internal server error
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Server error, please try again later
+
+    BadRequestError:
+      description: Invalid request parameters
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Invalid request parameters
+
+paths:
+  /audience/filters:
+    post:
+      tags: [Audience]
+      summary: Save a user filter
+      description: Saves a new filter for a user if it doesn't already exist
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  example: "Marketing Leads"
+                filter_data:
+                  type: object
+                  example: { "region": "North America", "industry": "Tech" }
+                tenant_id:
+                  type: string
+                  example: "tenant_123"
+                user_email:
+                  type: string
+                  format: email
+                  example: "user@example.com"
+      responses:
+        200:
+          description: Filter saved successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                  name:
+                    type: string
+                  filter_data:
+                    type: object
+                  tenant_id:
+                    type: string
+                  user_email:
+                    type: string
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+    get:
+      tags: [Audience]
+      summary: Get user filters
+      description: Fetches all filters for a given user and tenant
+      parameters:
+        - name: tenant_id
+          in: query
+          required: true
+          schema:
+            type: string
+          example: "tenant_123"
+        - name: user_email
+          in: query
+          required: true
+          schema:
+            type: string
+          example: "user@example.com"
+      responses:
+        200:
+          description: List of user filters
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: integer
+                    name:
+                      type: string
+                    filter_data:
+                      type: object
+                    tenant_id:
+                      type: string
+                    user_email:
+                      type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/filters/{filter_id}:
+    delete:
+      tags: [Audience]
+      summary: Delete a user filter
+      description: Soft deletes a user filter by marking it as deleted
+      parameters:
+        - name: filter_id
+          in: path
+          required: true
+          schema:
+            type: integer
+          example: 123
+        - name: user_email
+          in: query
+          required: true
+          schema:
+            type: string
+            format: email
+          example: "user@example.com"
+      responses:
+        200:
+          description: Filter deleted successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                  name:
+                    type: string
+                  filter_data:
+                    type: object
+                  tenant_id:
+                    type: string
+                  user_email:
+                    type: string
+                  is_deleted:
+                    type: string
+                    format: date-time
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/folders:
+    post:
+      tags: [Audience]
+      summary: Create a new folder
+      description: Creates a folder within the system
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  example: "New Folder"
+                tenant_id:
+                  type: string
+                  example: "tenant_123"
+                parent_folder_id:
+                  type: integer
+                  nullable: true
+                  example: 1
+      responses:
+        200:
+          description: Folder created successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                  name:
+                    type: string
+                  tenant_id:
+                    type: string
+                  root_folder:
+                    type: boolean
+                  children_folders:
+                    type: array
+                    items:
+                      type: integer
+                  segments:
+                    type: array
+                    items:
+                      type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+    get:
+      tags: [Audience]
+      summary: Get all folders
+      description: Fetches all folders for a given tenant
+      parameters:
+        - name: tenant_id
+          in: query
+          required: true
+          schema:
+            type: string
+          description: The tenant ID to fetch folders for
+      responses:
+        200:
+          description: Successfully retrieved folders
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: integer
+                    name:
+                      type: string
+                    tenant_id:
+                      type: string
+                    root_folder:
+                      type: boolean
+                    children_folders:
+                      type: array
+                      items:
+                        type: integer
+                    segments:
+                      type: array
+                      items:
+                        type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/folders/{folder_id}:
+    delete:
+      tags: [Audience]
+      summary: Delete a folder
+      description: Marks a folder as deleted and also deletes all its child folders
+      parameters:
+        - name: folder_id
+          in: path
+          required: true
+          schema:
+            type: integer
+          description: The ID of the folder to delete
+      responses:
+        200:
+          description: Successfully deleted folder
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                  name:
+                    type: string
+                  tenant_id:
+                    type: string
+                  root_folder:
+                    type: boolean
+                  children_folders:
+                    type: array
+                    items:
+                      type: integer
+                  segments:
+                    type: array
+                    items:
+                      type: string
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/cloudwatch-logs:
+    post:
+      tags: [Audience]
+      summary: Get CloudWatch logs with filters
+      description: Fetches CloudWatch logs based on the given parameters
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                logGroupName:
+                  type: string
+                  description: The name of the CloudWatch log group
+                logStreamNames:
+                  type: array
+                  items:
+                    type: string
+                  description: List of log stream names to filter
+                startTime:
+                  type: string
+                  format: date-time
+                  description: The start time to filter logs from
+                endTime:
+                  type: string
+                  format: date-time
+                  description: The end time to filter logs until
+                filterPattern:
+                  type: string
+                  description: A pattern to filter the log events by
+      responses:
+        200:
+          description: Successfully fetched logs
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        timestamp:
+                          type: string
+                          format: date-time
+                        message:
+                          type: string
+                        logStreamName:
+                          type: string
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/sam-filter-criteria:
+    post:
+      tags: [Audience]
+      summary: Get SAM filter criteria results
+      description: Executes a SQL query based on the provided payload
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                payload:
+                  type: object
+                  properties:
+                    source_of_data:
+                      type: string
+                      enum: ["ograph_data", "other_data"]
+      responses:
+        200:
+          description: Successfully fetched query and results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  query:
+                    type: string
+                  results:
+                    type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/search-master-data:
+    post:
+      tags: [Audience]
+      summary: Search for accounts based on query
+      description: Searches Salesforce accounts by name or URL
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  description: Query string for searching
+      responses:
+        200:
+          description: Successfully retrieved matching accounts
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    account_name:
+                      type: string
+                    account_url:
+                      type: string
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/look-alike-service:
+    post:
+      tags: [Audience]
+      summary: Process look-alike modeling
+      description: Executes look-alike modeling by combining customer account data
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                sqlQuery:
+                  type: string
+                customer_accounts:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      account_name:
+                        type: string
+                weights:
+                  type: object
+                  additionalProperties:
+                    type: number
+      responses:
+        200:
+          description: Successfully processed look-alike modeling
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    key:
+                      type: string
+                    account_name:
+                      type: string
+                    tier:
+                      type: string
+                    overallFit:
+                      type: number
+                    tags:
+                      type: array
+                      items:
+                        type: string
+                    orgSignals:
+                      type: array
+                      items:
+                        type: string
+                    relevanceSignals:
+                      type: array
+                      items:
+                        type: string
+                    profileSignals:
+                      type: array
+                      items:
+                        type: string
+                    stackSignals:
+                      type: array
+                      items:
+                        type: string
+                    crm:
+                      type: string
+                    sam:
+                      type: string
+                    employees:
+                      type: number
+                    hqCountry:
+                      type: string
+                    followers:
+                      type: number
+                    rank:
+                      type: integer
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/segment-filter-criteria:
+    post:
+      tags: [Audience]
+      summary: Get segment filter criteria with pagination
+      description: Executes SQL query with pagination
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                payload:
+                  type: string
+                table_slug:
+                  type: string
+                organisation:
+                  type: string
+                page:
+                  type: integer
+                  default: 1
+                limit:
+                  type: integer
+                  default: 20
+      responses:
+        200:
+          description: Successfully fetched segment filter criteria
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  query:
+                    type: string
+                  results:
+                    type: object
+                    properties:
+                      rows:
+                        type: array
+                        items:
+                          type: object
+                  pagination:
+                    type: object
+                    properties:
+                      total:
+                        type: integer
+                      totalPages:
+                        type: integer
+                      currentPage:
+                        type: integer
+                      hasMore:
+                        type: boolean
+                  message:
+                    type: string
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/segment-filter-criteria-count:
+    post:
+      tags: [Audience]
+      summary: Get count of segment filter criteria
+      description: Executes SQL query to fetch count
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                payload:
+                  type: string
+                table_slug:
+                  type: string
+                organisation:
+                  type: string
+      responses:
+        200:
+          description: Successfully fetched count
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  results:
+                    type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/fetch-all-segments:
+    post:
+      tags: [Audience]
+      summary: Get all segments for an organisation
+      description: Fetches all segments for a tenant
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                tenant_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved segments
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    segment_id:
+                      type: integer
+                    tenant_id:
+                      type: string
+                    name:
+                      type: string
+                    description:
+                      type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/fetch-segments-modelId:
+    post:
+      tags: [Audience]
+      summary: Get segments metadata based on model ID
+      description: Retrieves segment metadata for model and tenant
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                modelId:
+                  type: string
+                tenantId:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved segments metadata
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    segment_id:
+                      type: integer
+                    tenant_id:
+                      type: string
+                    model_id:
+                      type: string
+                    name:
+                      type: string
+                    description:
+                      type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/save-segment-data:
+    post:
+      tags: [Audience]
+      summary: Save segment data
+      description: Saves segment metadata and related data
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                tenentId:
+                  type: string
+                segmentName:
+                  type: string
+                folderName:
+                  type: string
+                audience:
+                  type: string
+                audience_id:
+                  type: string
+                size:
+                  type: integer
+                destination:
+                  type: string
+                owner:
+                  type: string
+                status:
+                  type: string
+                segmentData:
+                  type: array
+                  items:
+                    type: object
+                parent_folder_id:
+                  type: string
+                modelId:
+                  type: string
+      responses:
+        200:
+          description: Successfully saved segment data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  segmentId:
+                    type: integer
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        409:
+          description: Conflict, segment already exists
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error:
+                    type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audiences/saveAudienceCreateTable:
+    post:
+      tags: [Audience]
+      summary: Save audience data
+      description: Saves audience metadata and triggers signal processing
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                score_mode:
+                  type: string
+                accounts:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      account_id:
+                        type: string
+                      account_identifier:
+                        type: string
+                      account_url:
+                        type: string
+                      prediction_probability:
+                        type: number
+                        format: float
+                signal_weight:
+                  type: string
+                audience_name:
+                  type: string
+                email:
+                  type: string
+                organisation_id:
+                  type: string
+                size:
+                  type: integer
+                filter_data:
+                  type: string
+      responses:
+        200:
+          description: Successfully saved audience data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  message:
+                    type: string
+                  data:
+                    type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audiences/getAllAudience:
+    post:
+      tags: [Audience]
+      summary: Get all audience data for an organization
+      description: Fetches all audience records for an organization
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                organisation_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved audience data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  message:
+                    type: string
+                  data:
+                    type: array
+                    items:
+                      type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/getAudienceData:
+    post:
+      tags: [Audience]
+      summary: Get audience data for a specific table
+      description: Fetches data from audience_data schema table
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                table_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved audience data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: array
+                    items:
+                      type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/stats:
+    post:
+      tags: [Audience]
+      summary: Get statistics for audiences and segments
+      description: Fetches counts for different statuses
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                organisation_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved statistics
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  data:
+                    type: object
+                    properties:
+                      audiences:
+                        type: integer
+                      segments:
+                        type: integer
+                      inReview:
+                        type: integer
+                      draft:
+                        type: integer
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/segment-table-data:
+    post:
+      tags: [Audience]
+      summary: Get the table data for a segment
+      description: Fetches data from segment's specific table
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                segment_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved segment table data
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/training-data:
+    post:
+      tags: [Audience]
+      summary: Create training data and make predictions
+      description: Processes data for machine learning model
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                from_csv:
+                  type: boolean
+                sql_query:
+                  type: string
+                customer_accounts:
+                  type: array
+                  items:
+                    type: object
+                schema:
+                  type: string
+                csv_data:
+                  type: string
+      responses:
+        200:
+          description: Successfully created training data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                  modelTrainingDetails:
+                    type: object
+                  predictionResults:
+                    type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/sf-push:
+    post:
+      tags: [Audience]
+      summary: Sync data to Salesforce
+      description: Performs Salesforce data synchronization
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                object:
+                  type: string
+                tableName:
+                  type: string
+                fieldMappings:
+                  type: object
+                operationType:
+                  type: string
+      responses:
+        200:
+          description: Successfully synced to Salesforce
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  responseData:
+                    type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/notify-mail:
+    post:
+      tags: [Audience]
+      summary: Send status notification email
+      description: Sends email about audience status changes
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                audience_id:
+                  type: string
+                status:
+                  type: string
+      responses:
+        200:
+          description: Successfully sent notification
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/picklist-values:
+    post:
+      tags: [Audience]
+      summary: Fetch Salesforce picklist values
+      description: Retrieves picklist values for Salesforce object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                object:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved picklist values
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: true
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/update-audience-meta:
+    put:
+      tags: [Audience]
+      summary: Update audience metadata
+      description: Updates metadata for specific audience
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                audience_id:
+                  type: string
+                score_mode:
+                  type: string
+                accounts:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      account_id:
+                        type: string
+                      account_identifier:
+                        type: string
+                      account_url:
+                        type: string
+                      prediction_probability:
+                        type: number
+                        format: float
+                signal_weight:
+                  type: object
+                audience_name:
+                  type: string
+                email:
+                  type: string
+                organisation_id:
+                  type: string
+                size:
+                  type: integer
+                filter_data:
+                  type: object
+      responses:
+        200:
+          description: Successfully updated metadata
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  message:
+                    type: string
+                  signalBackendData:
+                    type: object
+        400:
+          $ref: '#/components/responses/BadRequestError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/segment-table-fields:
+    post:
+      tags: [Audience]
+      summary: Retrieve segment fields
+      description: Fetches fields of segment table
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                segment_table_name:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved fields
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    field_name:
+                      type: string
+                    field_type:
+                      type: string
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /audience/push-segment-to-mailchimp:
+    post:
+      tags: [Audience]
+      summary: Push segment data to Mailchimp
+      description: Pushes segment data to Mailchimp
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                user_id:
+                  type: string
+                audience_id:
+                  type: string
+                field_mappings:
+                  type: object
+                segment_table_name:
+                  type: string
+      responses:
+        200:
+          description: Successfully pushed to Mailchimp
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  message:
+                    type: string
+                  details:
+                    type: object
+        500:
+          $ref: '#/components/responses/ServerError'

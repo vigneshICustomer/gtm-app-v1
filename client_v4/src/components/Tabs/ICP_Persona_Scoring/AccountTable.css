@@ -1,0 +1,74 @@
+.tech-column {
+  padding: 8px;
+  position: relative;
+  min-height: 100px;
+}
+
+.tech-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 80px;
+  overflow-y: auto;
+  padding-right: 8px;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.tech-tags-container.expanded {
+  max-height: 300px;
+}
+
+.tech-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  background-color: #f0f7ff;
+  color: #1890ff;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  border: 1px solid #e6f0ff;
+  transition: all 0.2s;
+}
+
+.tech-tag:hover {
+  background-color: #e6f0ff;
+  border-color: #1890ff;
+}
+
+/* Custom scrollbar for technology tags container */
+.tech-tags-container::-webkit-scrollbar {
+  width: 4px;
+}
+
+.tech-tags-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.tech-tags-container::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.tech-tags-container::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Table cell styles */
+.ant-table-cell {
+  padding: 12px !important;
+  vertical-align: top;
+}
+
+.ant-table-thead > tr > th {
+  background: #fafafa !important;
+  font-weight: 600;
+  padding: 12px !important;
+}
+
+/* Ensure consistent row heights */
+.ant-table-tbody > tr > td {
+  transition: none !important;
+}

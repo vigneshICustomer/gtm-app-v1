@@ -1,0 +1,160 @@
+{
+  "operatorMap": {
+    "string": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "LIKE", "name": "contains" },
+        { "symbol": "NOT LIKE", "name": "notContains" },
+        { "symbol": "LIKE '_%'", "name": "startsWith" },
+        { "symbol": "LIKE '%_'", "name": "endsWith" }
+      ]
+    },
+    "textarea": {
+      "component": "TextArea",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "LIKE", "name": "contains" },
+        { "symbol": "NOT LIKE", "name": "notContains" }
+      ]
+    },
+    "boolean": {
+      "component": "Checkbox",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" }
+      ]
+    },
+    "reference": {
+      "component": "Select",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" }
+      ]
+    },
+    "picklist": {
+      "component": "Select",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" }
+      ]
+    },
+    "multipicklist": {
+      "component": "Select",
+      "operators": [
+        { "symbol": "IN", "name": "in" },
+        { "symbol": "NOT IN", "name": "notIn" }
+      ]
+    },
+    "date": {
+      "component": "DatePicker",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "<", "name": "before" },
+        { "symbol": ">", "name": "after" }
+      ]
+    },
+    "datetime": {
+      "component": "DatePicker",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "<", "name": "before" },
+        { "symbol": ">", "name": "after" }      
+      ]
+    },
+    "double": {
+      "component": "InputNumber",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": ">", "name": "greaterThan" },
+        { "symbol": "<", "name": "lessThan" },
+        { "symbol": "BETWEEN", "name": "between" }
+      ]
+    },
+    "currency": {
+      "component": "InputNumber",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": ">", "name": "greaterThan" },
+        { "symbol": "<", "name": "lessThan" },
+        { "symbol": "BETWEEN", "name": "between" }
+      ]
+    },
+    "percent": {
+      "component": "InputNumber",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": ">", "name": "greaterThan" },
+        { "symbol": "<", "name": "lessThan" },
+        { "symbol": "BETWEEN", "name": "between" }
+      ]
+    },
+    "phone": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "LIKE", "name": "contains" },
+        { "symbol": "NOT LIKE", "name": "notContains" }
+      ]
+    },
+    "email": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "LIKE", "name": "contains" }
+      ]
+    },
+    "url": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "LIKE", "name": "contains" },
+        { "symbol": "NOT LIKE", "name": "notContains" }
+      ]
+    },
+    "geolocation": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "within", "name": "within" }
+      ]
+    },
+    "address": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": "LIKE", "name": "contains" },
+        { "symbol": "NOT LIKE", "name": "notContains" }
+      ]
+    },
+    "id": {
+      "component": "Input",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" }
+      ]
+    },
+    "int": {
+      "component": "InputNumber",
+      "operators": [
+        { "symbol": "=", "name": "equals" },
+        { "symbol": "!=", "name": "notEquals" },
+        { "symbol": ">", "name": "greaterThan" },
+        { "symbol": "<", "name": "lessThan" },
+        { "symbol": "BETWEEN", "name": "between" }
+      ]
+    }
+  }
+}

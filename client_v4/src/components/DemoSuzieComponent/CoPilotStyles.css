@@ -1,0 +1,8 @@
+.extendSearch > .ant-input-wrapper > .ant-input-affix-wrapper-focused,
+.extendSearch > .ant-input-wrapper > .ant-input-affix-wrapper:hover {
+  border-color: #2966bc !important;
+}
+
+.copilotSwitchContainer .ant-switch-checked {
+  background-color: #2966bc !important;
+}

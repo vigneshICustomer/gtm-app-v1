@@ -1,0 +1,17 @@
+/* ul.ant-dropdown-menu.ant-dropdown-menu-sub.ant-dropdown-menu-vertical {
+    max-height: 40dvh !important;
+    overflow-y: auto !important;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+} */
+
+ul.ant-dropdown-menu.ant-dropdown-menu-sub.ant-dropdown-menu-vertical::-webkit-scrollbar {
+    display: none;
+}
+
+#new-segment-query-builder .e-group-action{
+    display: none;
+}
+.e-query-builder {
+    border: 0px solid !important;
+}

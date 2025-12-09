@@ -1,0 +1,2508 @@
+{
+  "Account": {
+ 
+    "Account Details": [
+      { "name": "ic_accountid", "example": "0123", "sf_mapping": "Id" },
+      {
+        "name": "account_name",
+        "example": "Example Corp",
+        "sf_mapping": "Name"
+      },
+      {
+        "name": "account_url",
+        "example": "https://example.com",
+        "sf_mapping": "Website"
+      },
+      {
+        "name": "account_phone",
+        "example": "+1-234-567-8900",
+        "sf_mapping": "Phone"
+      },
+      {
+        "name": "account_linkedin",
+        "example": "https://linkedin.com/company/example",
+        "sf_mapping": "LinkedIn__c"
+      }
+    ],
+    "Address & Location": [
+      {
+        "name": "account_addressstreet",
+        "example": "123 Main St",
+        "sf_mapping": "BillingStreet"
+      },
+      {
+        "name": "account_addresscity",
+        "example": "Sample City",
+        "sf_mapping": "BillingCity"
+      },
+      {
+        "name": "account_addressstate",
+        "example": "CA",
+        "sf_mapping": "BillingState"
+      },
+      {
+        "name": "account_addresszip",
+        "example": "90210",
+        "sf_mapping": "BillingPostalCode"
+      },
+      {
+        "name": "account_country",
+        "example": "United States",
+        "sf_mapping": "BillingCountry"
+      },
+      {
+        "name": "account_countrycode",
+        "example": "US",
+        "sf_mapping": "BillingCountryCode"
+      },
+      {
+        "name": "account_continent",
+        "example": "North America",
+        "sf_mapping": "Continent__c"
+      },
+      {
+        "name": "account_continentcode",
+        "example": "NA",
+        "sf_mapping": "ContinentCode__c"
+      }
+    ],
+    "Industry Classification": [
+      {
+        "name": "account_industry",
+        "example": "Technology",
+        "sf_mapping": "Industry"
+      },
+      {
+        "name": "account_subindustry",
+        "example": "Software",
+        "sf_mapping": "SubIndustry__c"
+      },
+      {
+        "name": "gics_code",
+        "example": "45102010",
+        "sf_mapping": "GICS_Code__c"
+      },
+      { "name": "sic_code", "example": "7372", "sf_mapping": "SIC_Code__c" },
+      {
+        "name": "naics_code",
+        "example": "511210",
+        "sf_mapping": "NAICS_Code__c"
+      }
+    ],
+    "Company Size & Revenue": [
+      {
+        "name": "account_employees",
+        "example": 500,
+        "sf_mapping": "NumberOfEmployees"
+      },
+      {
+        "name": "account_size",
+        "example": "Mid-size",
+        "sf_mapping": "Size__c"
+      },
+      {
+        "name": "account_revenue",
+        "example": 10000000,
+        "sf_mapping": "AnnualRevenue"
+      }
+    ],
+    "Technographic Profile": [
+      {
+        "name": "technographic",
+        "example": "Cloud Computing, SaaS, AI",
+        "sf_mapping": "Technographic__c"
+      }
+    ],
+
+    "Fimographics" : [
+      {
+        "name": "Account ID",
+        "example": "ic123456789",
+        "sf_mapping": "Account_ID__c"
+      },
+      {
+        "name": "Account Name",
+        "example": "ABC Technologies Inc.",
+        "sf_mapping": "Account_Name__c"
+      },
+      {
+        "name": "Legal Structure",
+        "example": "Limited Liability Company (LLC)",
+        "sf_mapping": "Legal_Structure__c"
+      },
+      {
+        "name": "Account City Details",
+        "example": "San Francisco for a tech company HQ",
+        "sf_mapping": "Account_City_Details__c"
+      },
+      {
+        "name": "Account Country",
+        "example": "United States",
+        "sf_mapping": "Account_Country__c"
+      },
+      {
+        "name": "Account Country Code",
+        "example": "US",
+        "sf_mapping": "Account_Country_Code__c"
+      },
+      {
+        "name": "Account Region",
+        "example": "California",
+        "sf_mapping": "Account_Region__c"
+      },
+      {
+        "name": "Account Region Code",
+        "example": "CA",
+        "sf_mapping": "Account_Region_Code__c"
+      },
+      {
+        "name": "Account State Details",
+        "example": "California, USA",
+        "sf_mapping": "Account_State_Details__c"
+      },
+      {
+        "name": "Account Street Details",
+        "example": "123 Main St",
+        "sf_mapping": "Account_Street_Details__c"
+      },
+      {
+        "name": "Account Zip Code Details",
+        "example": "94103",
+        "sf_mapping": "Account_Zip_Code_Details__c"
+      },
+      {
+        "name": "Business Model",
+        "example": "Subscription-based model for a SaaS company",
+        "sf_mapping": "Business_Model__c"
+      },
+      {
+        "name": "Credit Rating",
+        "example": "Credit rating of 'A' from a credit bureau",
+        "sf_mapping": "Credit_Rating__c"
+      },
+      {
+        "name": "Description",
+        "example": "A SaaS company focused on HR information solutions",
+        "sf_mapping": "Description__c"
+      },
+      {
+        "name": "Doing Business as",
+        "example": "Company operating as XYZ Corp and ABC Solutions",
+        "sf_mapping": "Doing_Business_As__c"
+      },
+      {
+        "name": "DUNS",
+        "example": "DUNS number for verifying business identity",
+        "sf_mapping": "DUNS__c"
+      },
+      {
+        "name": "Email Address",
+        "example": "contact@company.com",
+        "sf_mapping": "Email_Address__c"
+      },
+      {
+        "name": "Employee Range",
+        "example": "500-1000 employees",
+        "sf_mapping": "Employee_Range__c"
+      },
+      {
+        "name": "Funding Stage",
+        "example": "Series B funding stage",
+        "sf_mapping": "Funding_Stage__c"
+      },
+      {
+        "name": "Facebook ID",
+        "example": "Facebook page ID for social media marketing",
+        "sf_mapping": "Facebook_ID__c"
+      },
+      {
+        "name": "GICS Code",
+        "example": "45201010",
+        "sf_mapping": "GICS_Code__c"
+      },
+      {
+        "name": "GICS Description",
+        "example": "IT services and consulting under GICS standards",
+        "sf_mapping": "GICS_Description__c"
+      },
+      {
+        "name": "GitHub ID",
+        "example": "GitHub ID for open-source projects under the company's account",
+        "sf_mapping": "GitHub_ID__c"
+      },
+      {
+        "name": "Keywords",
+        "example": "SaaS, cloud computing, B2B software",
+        "sf_mapping": "Keywords__c"
+      },
+      {
+        "name": "LinkedIn ID",
+        "example": "123456789",
+        "sf_mapping": "LinkedIn_ID__c"
+      },
+      {
+        "name": "LinkedIn Industry",
+        "example": "Information Technology & Services",
+        "sf_mapping": "LinkedIn_Industry__c"
+      },
+      {
+        "name": "Main office relocation",
+        "example": "No",
+        "sf_mapping": "Main_Office_Relocation__c"
+      },
+      {
+        "name": "Market Capitalization",
+        "example": "$5 billion",
+        "sf_mapping": "Market_Capitalization__c"
+      },
+      {
+        "name": "NAICS Code",
+        "example": "518210",
+        "sf_mapping": "NAICS_Code__c"
+      },
+      {
+        "name": "NAICS Description",
+        "example": "Data Processing, Hosting, and Related",
+        "sf_mapping": "NAICS_Description__c"
+      },
+      {
+        "name": "Number of clients",
+        "example": "2,500+",
+        "sf_mapping": "Number_Of_Clients__c"
+      },
+      {
+        "name": "Number of locations",
+        "example": "5",
+        "sf_mapping": "Number_Of_Locations__c"
+      },
+      {
+        "name": "Offered Product & Services List",
+        "example": "Data Management, Cloud Storage",
+        "sf_mapping": "Offered_Product_Services__c"
+      },
+      {
+        "name": "Parent",
+        "example": "GlobalTech Holdings Ltd.",
+        "sf_mapping": "Parent__c"
+      },
+      {
+        "name": "Phone Number",
+        "example": "+1-800-555-6789",
+        "sf_mapping": "Phone_Number__c"
+      },
+      {
+        "name": "Revenue Range",
+        "example": "$100 million - $500 million annually",
+        "sf_mapping": "Revenue_Range__c"
+      },
+      {
+        "name": "SIC Code",
+        "example": "7372",
+        "sf_mapping": "SIC_Code__c"
+      },
+      {
+        "name": "SIC Description",
+        "example": "Prepackaged Software",
+        "sf_mapping": "SIC_Description__c"
+      },
+      {
+        "name": "Stock Market Symbol",
+        "example": "TNOV",
+        "sf_mapping": "Stock_Market_Symbol__c"
+      },
+      {
+        "name": "Stock Performance",
+        "example": "Stable; 5% growth in the last quarter",
+        "sf_mapping": "Stock_Performance__c"
+      },
+      {
+        "name": "Subsidiary",
+        "example": "No",
+        "sf_mapping": "Subsidiary__c"
+      },
+      {
+        "name": "Twitter ID",
+        "example": "@TechNovaInc",
+        "sf_mapping": "Twitter_ID__c"
+      },
+      {
+        "name": "Website",
+        "example": "www.technova.com",
+        "sf_mapping": "Website__c"
+      },
+      {
+        "name": "Year Founded",
+        "example": "2010",
+        "sf_mapping": "Year_Founded__c"
+      },
+      {
+        "name": "YouTube ID",
+        "example": "TechNovaChannel",
+        "sf_mapping": "YouTube_ID__c"
+      },
+      {
+        "name": "Instagram ID",
+        "example": "@companyhandle for brand presence",
+        "sf_mapping": "Instagram_ID__c"
+      },
+      {
+        "name": "IP",
+        "example": "12.234.23.234",
+        "sf_mapping": "IP__c"
+      },
+      {
+        "name": "Import/export",
+        "example": "Imports from China, Exports to EU",
+        "sf_mapping": "Import_Export__c"
+      },
+      {
+        "name": "Financial statements",
+        "example": "Annual revenue $10M",
+        "sf_mapping": "Financial_Statements__c"
+      },
+      {
+        "name": "Payment history",
+        "example": "30-day payment cycle",
+        "sf_mapping": "Payment_History__c"
+      },
+      {
+        "name": "Credit usage",
+        "example": "$500K credit line",
+        "sf_mapping": "Credit_Usage__c"
+      },
+      {
+        "name": "Bankruptcy information",
+        "example": "No bankruptcies in last 10 years",
+        "sf_mapping": "Bankruptcy_Information__c"
+      },
+      {
+        "name": "Extended linkage",
+        "example": "Subsidiary of XYZ Corp",
+        "sf_mapping": "Extended_Linkage__c"
+      },
+      {
+        "name": "Data depth indicator",
+        "example": "B (75% data completeness)",
+        "sf_mapping": "Data_Depth_Indicator__c"
+      },
+      {
+        "name": "Business priorities",
+        "example": "Expand into new markets",
+        "sf_mapping": "Business_Priorities__c"
+      },
+      {
+        "name": "Revenue metrics",
+        "example": "$500k ARR, 20% YoY growth",
+        "sf_mapping": "Revenue_Metrics__c"
+      },
+      {
+        "name": "TAM size",
+        "example": "5000 companies",
+        "sf_mapping": "TAM_Size__c"
+      },
+      {
+        "name": "workplace.additional phone",
+        "example": "84468",
+        "sf_mapping": "Workplace_Additional_Phone__c"
+      },
+      {
+        "name": "workplace.fips code",
+        "example": "6037",
+        "sf_mapping": "Workplace_Fips_Code__c"
+      },
+      {
+        "name": "workplace.fortune ranking",
+        "example": "500",
+        "sf_mapping": "Workplace_Fortune_Ranking__c"
+      },
+      {
+        "name": "workplace.has ecommerce",
+        "example": "TRUE",
+        "sf_mapping": "Workplace_Has_Ecommerce__c"
+      },
+      {
+        "name": "workplace.legal names",
+        "example": "Acme Corp.",
+        "sf_mapping": "Workplace_Legal_Names__c"
+      },
+      {
+        "name": "bankruptcies.created at",
+        "example": "2024-12-01T14:30:00Z",
+        "sf_mapping": "Bankruptcies_Created_At__c"
+      },
+      {
+        "name": "bankruptcies.filing date",
+        "example": "2023-11-15",
+        "sf_mapping": "Bankruptcies_Filing_Date__c"
+      },
+      {
+        "name": "bankruptcies.filing type",
+        "example": "Chapter 11",
+        "sf_mapping": "Bankruptcies_Filing_Type__c"
+      },
+      {
+        "name": "bankruptcies.release date",
+        "example": "2024-05-10",
+        "sf_mapping": "Bankruptcies_Release_Date__c"
+      },
+      {
+        "name": "location intents.score",
+        "example": "85",
+        "sf_mapping": "Location_Intents_Score__c"
+      },
+      {
+        "name": "opened for business on",
+        "example": "1995-06-01",
+        "sf_mapping": "Opened_For_Business_On__c"
+      },
+      {
+        "name": "operating hours.days",
+        "example": "[Monday, Tuesday]",
+        "sf_mapping": "Operating_Hours_Days__c"
+      },
+      {
+        "name": "operating hours.end time",
+        "example": "17:00",
+        "sf_mapping": "Operating_Hours_End_Time__c"
+      },
+      {
+        "name": "operating hours.start time",
+        "example": "09:00",
+        "sf_mapping": "Operating_Hours_Start_Time__c"
+      },
+      {
+        "name": "operating status",
+        "example": "Active",
+        "sf_mapping": "Operating_Status__c"
+      }
+    ],
+
+    "GTM & Customer Engagement" : [
+      {
+        "name": "abm-code",
+        "example": "ABM-Enterprise",
+        "sf_mapping": "ABM_Code__c"
+      },
+      {
+        "name": "ai-first",
+        "example": "AI-Powered Solutions",
+        "sf_mapping": "AI_First__c"
+      },
+      {
+        "name": "certificates",
+        "example": "AWS Certified Solutions Architect",
+        "sf_mapping": "Certificates__c"
+      },
+      {
+        "name": "community",
+        "example": "Slack Community",
+        "sf_mapping": "Community__c"
+      },
+      {
+        "name": "demo",
+        "example": "Demo Requested",
+        "sf_mapping": "Demo__c"
+      },
+      {
+        "name": "digital-tech-tags",
+        "example": "Martech Stack",
+        "sf_mapping": "Digital_Tech_Tags__c"
+      },
+      {
+        "name": "eCommerce",
+        "example": "Shopify Store",
+        "sf_mapping": "ECommerce__c"
+      },
+      {
+        "name": "event",
+        "example": "Attended Tech Conference 2024",
+        "sf_mapping": "Event__c"
+      },
+      {
+        "name": "free-plan",
+        "example": "Free Plan User",
+        "sf_mapping": "Free_Plan__c"
+      },
+      {
+        "name": "free-trial",
+        "example": "Free Trial Active",
+        "sf_mapping": "Free_Trial__c"
+      },
+      {
+        "name": "generative-ai",
+        "example": "Using GPT-4 API",
+        "sf_mapping": "Generative_AI__c"
+      },
+      {
+        "name": "job-opening-admin",
+        "example": "Admin Assistant Position",
+        "sf_mapping": "Job_Opening_Admin__c"
+      },
+      {
+        "name": "job-opening-analytics",
+        "example": "Data Analyst Role Open",
+        "sf_mapping": "Job_Opening_Analytics__c"
+      },
+      {
+        "name": "job-opening-engg",
+        "example": "Software Engineer Needed",
+        "sf_mapping": "Job_Opening_Engg__c"
+      },
+      {
+        "name": "job-opening-it",
+        "example": "IT Support Specialist",
+        "sf_mapping": "Job_Opening_IT__c"
+      },
+      {
+        "name": "job-opening-marketing",
+        "example": "Marketing Manager Role",
+        "sf_mapping": "Job_Opening_Marketing__c"
+      },
+      {
+        "name": "job-opening-sales",
+        "example": "Sales Executive Position",
+        "sf_mapping": "Job_Opening_Sales__c"
+      },
+      {
+        "name": "job-page",
+        "example": "/careers/jobs",
+        "sf_mapping": "Job_Page__c"
+      },
+      {
+        "name": "newsletter",
+        "example": "Monthly Newsletter Subscriber",
+        "sf_mapping": "Newsletter__c"
+      },
+      {
+        "name": "offer",
+        "example": "20% Off Holiday Discount",
+        "sf_mapping": "Offer__c"
+      },
+      {
+        "name": "partner",
+        "example": "Partnered with Google",
+        "sf_mapping": "Partner__c"
+      },
+      {
+        "name": "plg (Proudce Led Growth)",
+        "example": "PLG Strategy Active",
+        "sf_mapping": "PLG__c"
+      },
+      {
+        "name": "press-release",
+        "example": "New Product Launch Announcement",
+        "sf_mapping": "Press_Release__c"
+      },
+      {
+        "name": "pricing",
+        "example": "/pricing/plans",
+        "sf_mapping": "Pricing__c"
+      },
+      {
+        "name": "product-tour",
+        "example": "Completed Product Tour",
+        "sf_mapping": "Product_Tour__c"
+      },
+      {
+        "name": "video-content",
+        "example": "How to Use Our Product Video",
+        "sf_mapping": "Video_Content__c"
+      },
+      {
+        "name": "webinar",
+        "example": "Attended Future of Marketing Webinar",
+        "sf_mapping": "Webinar__c"
+      },
+      {
+        "name": "Accessibility Page",
+        "example": "/accessibility",
+        "sf_mapping": "Accessibility_Page__c"
+      },
+      {
+        "name": "Affiliate Program",
+        "example": "Affiliate Partner Program",
+        "sf_mapping": "Affiliate_Program__c"
+      },
+      {
+        "name": "Agency Program",
+        "example": "Agency Partnership Program",
+        "sf_mapping": "Agency_Program__c"
+      },
+      {
+        "name": "AI Messaging",
+        "example": "AI Chatbot Integration",
+        "sf_mapping": "AI_Messaging__c"
+      },
+      {
+        "name": "API Docs",
+        "example": "API Documentation Link",
+        "sf_mapping": "API_Docs__c"
+      },
+      {
+        "name": "Blogs",
+        "example": "Latest Industry Trends Blog",
+        "sf_mapping": "Blogs__c"
+      },
+      {
+        "name": "Buy",
+        "example": "Buy Now Button",
+        "sf_mapping": "Buy__c"
+      },
+      {
+        "name": "Certification",
+        "example": "Certified Digital Marketer",
+        "sf_mapping": "Certification__c"
+      },
+      {
+        "name": "Culture Content",
+        "example": "Company Culture Video",
+        "sf_mapping": "Culture_Content__c"
+      },
+      {
+        "name": "Customer Referral Program",
+        "example": "Refer a Friend Program",
+        "sf_mapping": "Customer_Referral_Program__c"
+      },
+      {
+        "name": "DEI Content",
+        "example": "DEI Annual Report",
+        "sf_mapping": "DEI_Content__c"
+      },
+      {
+        "name": "Developer Portal",
+        "example": "Developer Resources Page",
+        "sf_mapping": "Developer_Portal__c"
+      },
+      {
+        "name": "Discord Community",
+        "example": "Discord Server Link",
+        "sf_mapping": "Discord_Community__c"
+      },
+      {
+        "name": "Discourse Community",
+        "example": "Discourse Forum Link",
+        "sf_mapping": "Discourse_Community__c"
+      },
+      {
+        "name": "Download/Install",
+        "example": "Download Link",
+        "sf_mapping": "Download_Install__c"
+      },
+      {
+        "name": "E-Commerce",
+        "example": "E-Commerce Store",
+        "sf_mapping": "E_Commerce__c"
+      },
+      {
+        "name": "Enterprise Offer",
+        "example": "Enterprise Pricing Plans",
+        "sf_mapping": "Enterprise_Offer__c"
+      },
+      {
+        "name": "Events",
+        "example": "Upcoming Events Calendar",
+        "sf_mapping": "Events__c"
+      },
+      {
+        "name": "Hybrid Workplace",
+        "example": "Hybrid Work Policy Document",
+        "sf_mapping": "Hybrid_Workplace__c"
+      },
+      {
+        "name": "G2 Badge",
+        "example": "G2 Best Software Award",
+        "sf_mapping": "G2_Badge__c"
+      },
+      {
+        "name": "Generative AI Messaging",
+        "example": "Generative Text Responses",
+        "sf_mapping": "Generative_AI_Messaging__c"
+      },
+      {
+        "name": "GitHub Page",
+        "example": "GitHub Repository Link",
+        "sf_mapping": "GitHub_Page__c"
+      },
+      {
+        "name": "Has Login",
+        "example": "Requires User Login",
+        "sf_mapping": "Has_Login__c"
+      },
+      {
+        "name": "Has Mobile App",
+        "example": "Available on iOS and Android",
+        "sf_mapping": "Has_Mobile_App__c"
+      },
+      {
+        "name": "Integrations",
+        "example": "Integrates with Salesforce",
+        "sf_mapping": "Integrations__c"
+      },
+      {
+        "name": "LI Followers",
+        "example": "10,000 LinkedIn Followers",
+        "sf_mapping": "LI_Followers__c"
+      },
+      {
+        "name": "LinkedIn Ads",
+        "example": "LinkedIn Sponsored Content",
+        "sf_mapping": "LinkedIn_Ads__c"
+      },
+      {
+        "name": "Multiple Integrations",
+        "example": "Integrates with Zapier, HubSpot",
+        "sf_mapping": "Multiple_Integrations__c"
+      },
+      {
+        "name": "Multiple Markets",
+        "example": "Operating in North America & Europe",
+        "sf_mapping": "Multiple_Markets__c"
+      },
+      {
+        "name": "Multiple Products",
+        "example": "Product Line: Software & Hardware",
+        "sf_mapping": "Multiple_Products__c"
+      },
+      {
+        "name": "Online Reviews",
+        "example": "4.5 Stars on Trustpilot",
+        "sf_mapping": "Online_Reviews__c"
+      },
+      {
+        "name": "Open Source",
+        "example": "Open Source Project Repository",
+        "sf_mapping": "Open_Source__c"
+      },
+      {
+        "name": "Other Community",
+        "example": "Community Forum Link",
+        "sf_mapping": "Other_Community__c"
+      },
+      {
+        "name": "Partners",
+        "example": "Strategic Partnership with XYZ Corp",
+        "sf_mapping": "Partners__c"
+      },
+      {
+        "name": "Platform",
+        "example": "SaaS Platform",
+        "sf_mapping": "Platform__c"
+      },
+      {
+        "name": "Podcast",
+        "example": "Tech Talks Podcast",
+        "sf_mapping": "Podcast__c"
+      },
+      {
+        "name": "Product Tour",
+        "example": "Interactive Product Tour",
+        "sf_mapping": "Product_Tour__c"
+      },
+      {
+        "name": "Product-Led Growth (PLG)",
+        "example": "PLG Strategy Document focusing on product-driven growth",
+        "sf_mapping": "PLG_Strategy__c"
+      },
+      {
+        "name": "RBAC/ABAC Pricing",
+        "example": "Tiered pricing based on user roles and attributes",
+        "sf_mapping": "RBAC_ABAC_Pricing__c"
+      },
+      {
+        "name": "Commercial engagement indicators",
+        "example": "5 active contracts",
+        "sf_mapping": "Commercial_Engagement_Indicators__c"
+      },
+      {
+        "name": "Material events (legal, registrations)",
+        "example": "Recent merger announcement",
+        "sf_mapping": "Material_Events__c"
+      },
+      {
+        "name": "Projects",
+        "example": "Launching a new product line",
+        "sf_mapping": "Projects__c"
+      },
+      {
+        "name": "Search query",
+        "example": "SaaS companies in London",
+        "sf_mapping": "Search_Query__c"
+      },
+      {
+        "name": "Search filters",
+        "example": "Industry: Technology, Employee count: 50-200",
+        "sf_mapping": "Search_Filters__c"
+      },
+      {
+        "name": "Integration status",
+        "example": "Connected to Salesforce",
+        "sf_mapping": "Integration_Status__c"
+      },
+      {
+        "name": "Sync frequency",
+        "example": "Daily",
+        "sf_mapping": "Sync_Frequency__c"
+      },
+      {
+        "name": "Tags",
+        "example": "free trial avilable on website",
+        "sf_mapping": "Tags__c"
+      }
+    ],
+    
+    "Signals":[
+      {
+        "name": "Account Scoring",
+        "example": "85/100",
+        "sf_mapping": "Account_Scoring__c"
+      },
+      {
+        "name": "Compliance Status",
+        "example": "GDPR compliant",
+        "sf_mapping": "Compliance_Status__c"
+      },
+      {
+        "name": "Funding",
+        "example": "New funding round: $500K",
+        "sf_mapping": "Funding__c"
+      },
+      {
+        "name": "Headcount Growth",
+        "example": "10% increase in headcount",
+        "sf_mapping": "Headcount_Growth__c"
+      },
+      {
+        "name": "Recruiting Velocity",
+        "example": "High recruiting velocity",
+        "sf_mapping": "Recruiting_Velocity__c"
+      },
+      {
+        "name": "Trigger Events",
+        "example": "New office opening",
+        "sf_mapping": "Trigger_Events__c"
+      },
+      {
+        "name": "Technology Usage",
+        "example": "Using cloud services",
+        "sf_mapping": "Technology_Usage__c"
+      },
+      {
+        "name": "Traffic Rank",
+        "example": "Ranked in the top 50K websites",
+        "sf_mapping": "Traffic_Rank__c"
+      },
+      {
+        "name": "Intent Topic",
+        "example": "Spinnaker Support",
+        "sf_mapping": "Intent_Topic__c"
+      },
+      {
+        "name": "Intent Score",
+        "example": "98",
+        "sf_mapping": "Intent_Score__c"
+      },
+      {
+        "name": "Executive Hiring",
+        "example": "TRUE",
+        "sf_mapping": "Executive_Hiring__c"
+      },
+      {
+        "name": "Director Hiring",
+        "example": "FALSE",
+        "sf_mapping": "Director_Hiring__c"
+      },
+      {
+        "name": "Hiring 2-5 Software Engineering Roles",
+        "example": "",
+        "sf_mapping": "Hiring_2_5_Software_Engineering_Roles__c"
+      },
+      {
+        "name": "Hiring 4+ Software Engineering Roles",
+        "example": "",
+        "sf_mapping": "Hiring_4_Plus_Software_Engineering_Roles__c"
+      },
+      {
+        "name": "Hiring ABM",
+        "example": "",
+        "sf_mapping": "Hiring_ABM__c"
+      },
+      {
+        "name": "Hiring AE/AM",
+        "example": "",
+        "sf_mapping": "Hiring_AE_AM__c"
+      },
+      {
+        "name": "Hiring Affiliate Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Affiliate_Marketing__c"
+      },
+      {
+        "name": "Hiring Artificial Intelligence",
+        "example": "",
+        "sf_mapping": "Hiring_Artificial_Intelligence__c"
+      },
+      {
+        "name": "Hiring Brand/Comms",
+        "example": "",
+        "sf_mapping": "Hiring_Brand_Comms__c"
+      },
+      {
+        "name": "Hiring Business Operations",
+        "example": "",
+        "sf_mapping": "Hiring_Business_Operations__c"
+      },
+      {
+        "name": "Hiring CFO or CAE",
+        "example": "",
+        "sf_mapping": "Hiring_CFO_CAE__c"
+      },
+      {
+        "name": "Hiring Chief of Staff",
+        "example": "",
+        "sf_mapping": "Hiring_Chief_Of_Staff__c"
+      },
+      {
+        "name": "Hiring CISO",
+        "example": "",
+        "sf_mapping": "Hiring_CISO__c"
+      },
+      {
+        "name": "Hiring Community",
+        "example": "",
+        "sf_mapping": "Hiring_Community__c"
+      },
+      {
+        "name": "Hiring Comp & Benefits",
+        "example": "",
+        "sf_mapping": "Hiring_Comp_Benefits__c"
+      },
+      {
+        "name": "Hiring Compliance or GRC",
+        "example": "",
+        "sf_mapping": "Hiring_Compliance_GRC__c"
+      },
+      {
+        "name": "Hiring Consumer Insights",
+        "example": "",
+        "sf_mapping": "Hiring_Consumer_Insights__c"
+      },
+      {
+        "name": "Hiring Content Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Content_Marketing__c"
+      },
+      {
+        "name": "Hiring Copywriter",
+        "example": "",
+        "sf_mapping": "Hiring_Copywriter__c"
+      },
+      {
+        "name": "Hiring CS Leader",
+        "example": "",
+        "sf_mapping": "Hiring_CS_Leader__c"
+      },
+      {
+        "name": "Hiring Customer Analytics",
+        "example": "",
+        "sf_mapping": "Hiring_Customer_Analytics__c"
+      },
+      {
+        "name": "Hiring Customer Experience",
+        "example": "",
+        "sf_mapping": "Hiring_Customer_Experience__c"
+      },
+      {
+        "name": "Hiring Customer Operations",
+        "example": "",
+        "sf_mapping": "Hiring_Customer_Operations__c"
+      },
+      {
+        "name": "Hiring Customer Success",
+        "example": "",
+        "sf_mapping": "Hiring_Customer_Success__c"
+      },
+      {
+        "name": "Hiring Data Governance",
+        "example": "",
+        "sf_mapping": "Hiring_Data_Governance__c"
+      },
+      {
+        "name": "Hiring Data Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Data_Leader__c"
+      },
+      {
+        "name": "Hiring Data Science",
+        "example": "",
+        "sf_mapping": "Hiring_Data_Science__c"
+      },
+      {
+        "name": "Hiring Data Team",
+        "example": "",
+        "sf_mapping": "Hiring_Data_Team__c"
+      },
+      {
+        "name": "Hiring DEI",
+        "example": "",
+        "sf_mapping": "Hiring_DEI__c"
+      },
+      {
+        "name": "Hiring Demand Gen",
+        "example": "",
+        "sf_mapping": "Hiring_Demand_Gen__c"
+      },
+      {
+        "name": "Hiring Design",
+        "example": "",
+        "sf_mapping": "Hiring_Design__c"
+      },
+      {
+        "name": "Hiring Design Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Design_Leader__c"
+      },
+      {
+        "name": "Hiring Dev Experience",
+        "example": "",
+        "sf_mapping": "Hiring_Dev_Experience__c"
+      },
+      {
+        "name": "Hiring Dev Ops",
+        "example": "",
+        "sf_mapping": "Hiring_Dev_Ops__c"
+      },
+      {
+        "name": "Hiring Digital Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Digital_Marketing__c"
+      },
+      {
+        "name": "Hiring E-Commerce",
+        "example": "",
+        "sf_mapping": "Hiring_E_Commerce__c"
+      },
+      {
+        "name": "Hiring Engineering",
+        "example": "",
+        "sf_mapping": "Hiring_Engineering__c"
+      },
+      {
+        "name": "Hiring Engineering Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Engineering_Leader__c"
+      },
+      {
+        "name": "Hiring Engineering Manager",
+        "example": "",
+        "sf_mapping": "Hiring_Engineering_Manager__c"
+      },
+      {
+        "name": "Hiring Enterprise",
+        "example": "",
+        "sf_mapping": "Hiring_Enterprise__c"
+      },
+      {
+        "name": "Hiring Event Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Event_Marketing__c"
+      },
+      {
+        "name": "Hiring Exec/Admin Assistant",
+        "example": "",
+        "sf_mapping": "Hiring_Exec_Admin_Assistant__c"
+      },
+      {
+        "name": "Hiring Field Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Field_Marketing__c"
+      },
+      {
+        "name": "Hiring Field Sales",
+        "example": "",
+        "sf_mapping": "Hiring_Field_Sales__c"
+      },
+      {
+        "name": "Hiring Field Support",
+        "example": "",
+        "sf_mapping": "Hiring_Field_Support__c"
+      },
+      {
+        "name": "Hiring Finance",
+        "example": "",
+        "sf_mapping": "Hiring_Finance__c"
+      },
+      {
+        "name": "Hiring Finance Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Finance_Leader__c"
+      },
+      {
+        "name": "Hiring Growth",
+        "example": "",
+        "sf_mapping": "Hiring_Growth__c"
+      },
+      {
+        "name": "Hiring HR",
+        "example": "",
+        "sf_mapping": "Hiring_HR__c"
+      },
+      {
+        "name": "Hiring HR Leader",
+        "example": "",
+        "sf_mapping": "Hiring_HR_Leader__c"
+      },
+      {
+        "name": "Hiring Hybrid Roles",
+        "example": "",
+        "sf_mapping": "Hiring_Hybrid_Roles__c"
+      },
+      {
+        "name": "Hiring Integrations Engineer",
+        "example": "",
+        "sf_mapping": "Hiring_Integrations_Engineer__c"
+      },
+      {
+        "name": "Hiring IT",
+        "example": "",
+        "sf_mapping": "Hiring_IT__c"
+      },
+      {
+        "name": "Hiring L&D",
+        "example": "",
+        "sf_mapping": "Hiring_L_D__c"
+      },
+      {
+        "name": "Hiring Legal",
+        "example": "",
+        "sf_mapping": "Hiring_Legal__c"
+      },
+      {
+        "name": "Hiring Machine Learning",
+        "example": "",
+        "sf_mapping": "Hiring_Machine_Learning__c"
+      },
+      {
+        "name": "Hiring Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Marketing__c"
+      },
+      {
+        "name": "Hiring Marketing Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Marketing_Leader__c"
+      },
+      {
+        "name": "Hiring Marketing Ops",
+        "example": "",
+        "sf_mapping": "Hiring_Marketing_Ops__c"
+      },
+      {
+        "name": "Hiring Mobile Engineering",
+        "example": "",
+        "sf_mapping": "Hiring_Mobile_Engineering__c"
+      },
+      {
+        "name": "Hiring Omnichannel Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Omnichannel_Marketing__c"
+      },
+      {
+        "name": "Hiring Partnership",
+        "example": "",
+        "sf_mapping": "Hiring_Partnership__c"
+      },
+      {
+        "name": "Hiring Privacy",
+        "example": "",
+        "sf_mapping": "Hiring_Privacy__c"
+      },
+      {
+        "name": "Hiring Product",
+        "example": "",
+        "sf_mapping": "Hiring_Product__c"
+      },
+      {
+        "name": "Hiring Product Design",
+        "example": "",
+        "sf_mapping": "Hiring_Product_Design__c"
+      },
+      {
+        "name": "Hiring Product Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Product_Leader__c"
+      },
+      {
+        "name": "Hiring Product Led",
+        "example": "",
+        "sf_mapping": "Hiring_Product_Led__c"
+      },
+      {
+        "name": "Hiring Product Management",
+        "example": "",
+        "sf_mapping": "Hiring_Product_Management__c"
+      },
+      {
+        "name": "Hiring Product Marketing",
+        "example": "",
+        "sf_mapping": "Hiring_Product_Marketing__c"
+      },
+      {
+        "name": "Hiring Product Ops",
+        "example": "",
+        "sf_mapping": "Hiring_Product_Ops__c"
+      },
+      {
+        "name": "Hiring Program Management",
+        "example": "",
+        "sf_mapping": "Hiring_Program_Management__c"
+      },
+      {
+        "name": "Hiring QA",
+        "example": "",
+        "sf_mapping": "Hiring_QA__c"
+      },
+      {
+        "name": "Hiring Recruiters",
+        "example": "",
+        "sf_mapping": "Hiring_Recruiters__c"
+      },
+      {
+        "name": "Hiring Recruiting Operations",
+        "example": "",
+        "sf_mapping": "Hiring_Recruiting_Operations__c"
+      },
+      {
+        "name": "Hiring Remote Roles",
+        "example": "",
+        "sf_mapping": "Hiring_Remote_Roles__c"
+      },
+      {
+        "name": "Hiring Research Ops",
+        "example": "",
+        "sf_mapping": "Hiring_Research_Ops__c"
+      },
+      {
+        "name": "Hiring Rev/Sales Ops",
+        "example": "",
+        "sf_mapping": "Hiring_Rev_Sales_Ops__c"
+      },
+      {
+        "name": "Hiring Sales",
+        "example": "",
+        "sf_mapping": "Hiring_Sales__c"
+      },
+      {
+        "name": "Hiring Sales Enablement",
+        "example": "",
+        "sf_mapping": "Hiring_Sales_Enablement__c"
+      },
+      {
+        "name": "Hiring Sales Leader",
+        "example": "",
+        "sf_mapping": "Hiring_Sales_Leader__c"
+      },
+      {
+        "name": "Hiring Sales/Solutions Engineering",
+        "example": "",
+        "sf_mapping": "Hiring_Sales_Solutions_Engineer__c"
+      },
+      {
+        "name": "Hiring SDR/BDR",
+        "example": "",
+        "sf_mapping": "Hiring_SDR_BDR__c"
+      },
+      {
+        "name": "Hiring Security",
+        "example": "",
+        "sf_mapping": "Hiring_Security__c"
+      },
+      {
+        "name": "Hiring Security Engineering",
+        "example": "",
+        "sf_mapping": "Hiring_Security_Engineering__c"
+      },
+      {
+        "name": "Hiring Software Engineering",
+        "example": "",
+        "sf_mapping": "Hiring_Software_Engineering__c"
+      },
+      {
+        "name": "Hiring Solutions Engineering",
+        "example": "",
+        "sf_mapping": "Hiring_Solutions_Engineering__c"
+      },
+      {
+        "name": "Hiring Support",
+        "example": "",
+        "sf_mapping": "Hiring_Support__c"
+      },
+      {
+        "name": "Hiring Support Operations",
+        "example": "",
+        "sf_mapping": "Hiring_Support_Operations__c"
+      },
+      {
+        "name": "Hiring Sustainability Role",
+        "example": "",
+        "sf_mapping": "Hiring_Sustainability_Role__c"
+      },
+      {
+        "name": "Hiring Technical PM",
+        "example": "",
+        "sf_mapping": "Hiring_Technical_PM__c"
+      },
+      {
+        "name": "Hiring Technical Recruiter",
+        "example": "",
+        "sf_mapping": "Hiring_Technical_Recruiter__c"
+      },
+      {
+        "name": "Hiring Workforce Management",
+        "example": "",
+        "sf_mapping": "Hiring_Workforce_Management__c"
+      },
+      {
+        "name": "Jobs mention AB Testing",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_AB_Testing__c"
+      },
+      {
+        "name": "Jobs mention Auth",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Auth__c"
+      },
+      {
+        "name": "Jobs mention CCPA",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_CCPA__c"
+      },
+      {
+        "name": "Jobs Mention CFO or CAE",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_CFO_CAE__c"
+      },
+      {
+        "name": "Jobs mention Cloud Migration",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Cloud_Migration__c"
+      },
+      {
+        "name": "Jobs mention Cold Calling",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Cold_Calling__c"
+      },
+      {
+        "name": "Jobs mention Contractor",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Contractor__c"
+      },
+      {
+        "name": "Jobs mention DEI",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_DEI__c"
+      },
+      {
+        "name": "Jobs mention Digital Transformation",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Digital_Transformation__c"
+      },
+      {
+        "name": "Jobs mention Employee Training",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Employee_Training__c"
+      },
+      {
+        "name": "Jobs mention Equity Compensation",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Equity_Compensation__c"
+      },
+      {
+        "name": "Jobs mention GDPR",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_GDPR__c"
+      },
+      {
+        "name": "Jobs mention Health Stipend",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Health_Stipend__c"
+      },
+      {
+        "name": "Jobs mention HIPAA",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_HIPAA__c"
+      },
+      {
+        "name": "Jobs mention HITRUST",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_HITRUST__c"
+      },
+      {
+        "name": "Jobs mention International",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_International__c"
+      },
+      {
+        "name": "Jobs mention ISO 27001",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_ISO_27001__c"
+      },
+      {
+        "name": "Jobs mention L&D",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_L_D__c"
+      },
+      {
+        "name": "Jobs mention Mobile",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Mobile__c"
+      },
+      {
+        "name": "Jobs mention NIST",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_NIST__c"
+      },
+      {
+        "name": "Jobs mention Pay Equity",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Pay_Equity__c"
+      },
+      {
+        "name": "Jobs mention PCI",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_PCI__c"
+      },
+      {
+        "name": "Jobs mention Product Led",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Product_Led__c"
+      },
+      {
+        "name": "Jobs mention Qualitative",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Qualitative__c"
+      },
+      {
+        "name": "Jobs mention RBAC/ABAC",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_RBAC_ABAC__c"
+      },
+      {
+        "name": "Jobs mention Retail Channel Sales",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Retail_Chain__c"
+      },
+      {
+        "name": "Jobs mention SOC2",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_SOC2__c"
+      },
+      {
+        "name": "Jobs mention User Research",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_User_Research__c"
+      },
+      {
+        "name": "Jobs mention Vulnerability",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Vulnerability__c"
+      },
+      {
+        "name": "Jobs mention Workforce Management",
+        "example": "",
+        "sf_mapping": "Jobs_Mention_Workforce_Management__c"
+      },
+      {
+        "name": "Recruiting Velocity: High",
+        "example": "",
+        "sf_mapping": "Recruiting_Velocity_High__c"
+      },
+      {
+        "name": "Recruiting Velocity: Low",
+        "example": "",
+        "sf_mapping": "Recruiting_Velocity_Low__c"
+      },
+      {
+        "name": "Recruiting Velocity: Moderate",
+        "example": "",
+        "sf_mapping": "Recruiting_Velocity_Moderate__c"
+      },
+      {
+        "name": "Recruiting Velocity: None",
+        "example": "",
+        "sf_mapping": "Recruiting_Velocity_None__c"
+      },
+      {
+        "name": "Recruiting Velocity: Very High",
+        "example": "",
+        "sf_mapping": "Recruiting_Velocity_Very_High__c"
+      }
+    ],
+  
+
+    "Technographic" : [
+      {
+        "name": "Vendor",
+        "example": "Oracle Corporation",
+        "sf_mapping": "Vendor__c"
+      },
+      {
+        "name": "Product",
+        "example": "Java",
+        "sf_mapping": "Product__c"
+      },
+      {
+        "name": "Date First Verified",
+        "example": "12/20/2024",
+        "sf_mapping": "Date_First_Verified__c"
+      },
+      {
+        "name": "Date Last Verified",
+        "example": "12/20/2024",
+        "sf_mapping": "Date_Last_Verified__c"
+      },
+      {
+        "name": "Intensity",
+        "example": "3",
+        "sf_mapping": "Intensity__c"
+      },
+      {
+        "name": "Category Parent",
+        "example": "Data Center Solutions",
+        "sf_mapping": "Category_Parent__c"
+      },
+      {
+        "name": "Category",
+        "example": "Operating Systems & Computing Languages",
+        "sf_mapping": "Category__c"
+      },
+      {
+        "name": "Attributes",
+        "example": "Open Source",
+        "sf_mapping": "Attributes__c"
+      },
+      {
+        "name": "Web activity",
+        "example": "10,000 monthly visits",
+        "sf_mapping": "Web_Activity__c"
+      }
+    ]
+  },
+
+
+  "Contact": {
+    "Contact Details": [
+      { "name": "ic_contactid", "example": "4567", "sf_mapping": "Id" },
+      { "name": "salutation", "example": "Mr.", "sf_mapping": "Salutation" },
+      { "name": "first_name", "example": "John", "sf_mapping": "FirstName" },
+      { "name": "last_name", "example": "Doe", "sf_mapping": "LastName" },
+      {
+        "name": "contact_email",
+        "example": "john.doe@example.com",
+        "sf_mapping": "Email"
+      },
+      {
+        "name": "email_validation_status",
+        "example": "Valid",
+        "sf_mapping": "EmailValidationStatus__c"
+      },
+      {
+        "name": "linkedin_url",
+        "example": "https://linkedin.com/in/johndoe",
+        "sf_mapping": "LinkedIn__c"
+      },
+      {
+        "name": "account_name",
+        "example": "Example Corp",
+        "sf_mapping": "Name"
+      }
+    ],
+    "Job Information": [
+      {
+        "name": "job_title",
+        "example": "Senior Software Engineer",
+        "sf_mapping": "Title"
+      },
+      {
+        "name": "job_level",
+        "example": "Mid-level",
+        "sf_mapping": "JobLevel__c"
+      },
+      {
+        "name": "job_function",
+        "example": "Engineering",
+        "sf_mapping": "JobFunction__c"
+      }
+    ],
+    "Location Details": [
+      {
+        "name": "location_tag",
+        "example": "HQ",
+        "sf_mapping": "LocationTag__c"
+      }
+    ],
+
+
+
+
+    
+    "Demographics": [
+      {
+        "name": "Age",
+        "example": "32",
+        "sf_mapping": "Age__c"
+      },
+      {
+        "name": "Browser",
+        "example": "Chrome",
+        "sf_mapping": "Browser__c"
+      },
+      {
+        "name": "Cell Phone Number",
+        "example": "'+1 (555) 123-4567",
+        "sf_mapping": "CellPhoneNumber__c"
+      },
+      {
+
+        "name": "Citizenship and Immigration",
+        "example": "U.S. citizen",
+        "sf_mapping": "CitizenshipAndImmigration__c"
+      },
+      {
+        "name": "Contact Country",
+        "example": "Canada",
+        "sf_mapping": "ContactCountry__c"
+      },
+      {
+        "name": "Contact Location City Details",
+        "example": "Toronto",
+        "sf_mapping": "ContactLocation__c"
+      },
+      
+      {
+        "name": "Contact Location Country Code",
+        "example": "CA",
+        "sf_mapping": "ContryCode__c"
+      },
+      
+      {
+        "name": "Contact Location Region Code",
+        "example": "ON",
+        "sf_mapping": "RegionCode__c"
+      },
+      
+      {
+        "name": "Contact Location State Details",
+        "example": "Ontario",
+        "sf_mapping": "StateDetails__c"
+      },
+      
+      {
+        "name": "Contact Location Street Details",
+        "example": "123 Maple St.",
+        "sf_mapping": "StreetDetail__c"
+      },
+      
+      {
+        "name": "Contact Location Zip Code Details",
+        "example": "M5J 2N8",
+        "sf_mapping": "ZipCode__c"
+      },
+      
+      {
+        "name": "Country Region",
+        "example": "Eastern Canada",
+        "sf_mapping": "Region__c"
+      },
+      {
+        "name": "Credit Score",
+        "example": "720",
+        "sf_mapping": "CreditScore__c"
+      },
+      {
+        "name": "Country Region",
+        "example": "Eastern Canada",
+        "sf_mapping": "Region__c"
+      },
+      {
+        "name": "Device",
+        "example": "iPhone 13",
+        "sf_mapping": "Device__c"
+      },
+      {
+        "name": "Ethnicity and Race",
+        "example": "Hispanic",
+        "sf_mapping": "Region__c"
+      },
+      {
+        "name": "Facebook Id of Contact",
+        "example": "fb.com/johndoe",
+        "sf_mapping": "FacbookIdContact__c"
+      },
+      {
+        "name": "Fips Code ",
+        "example": "6075 ",
+        "sf_mapping": "FipsCode__c"
+      },
+      {
+        "name": "Gender ",
+        "example": "Female ",
+        "sf_mapping": "Gender__c"
+      },
+      {
+        "name": "Github Id ",
+        "example": "github.com/janedoe ",
+        "sf_mapping": "GithubId__c"
+      },
+      {
+        "name": "Income Group  ",
+        "example": "$75K-$100K ",
+        "sf_mapping": "Income__c"
+      },
+      {
+        "name": "Instagram Id of Contact ",
+        "example": "@janedoe ",
+        "sf_mapping": "InstagramId__c"
+      },
+      {
+        "name": "Ip ",
+        "example": "192.168.1.1 ",
+        "sf_mapping": "Ip__c"
+      },
+      {
+        "name": "Jobs.location ",
+        "example": "New York, NY ",
+        "sf_mapping": "JobsLocation__c"
+      },
+      {
+        "name": "Jobs.location Details ",
+        "example": "{city: New York, state: NY}",
+        "sf_mapping": "JobLocation__c"
+      },
+      {
+        "name": "Language",
+        "example": "English, Spanish ",
+        "sf_mapping": "Language__c"
+      },
+      {
+        "name": "Lat ",
+        "example": "37.7749",
+        "sf_mapping": "Lat__c"
+      },
+      {
+        "name": "Lifestyle Segments",
+        "example": "Health Enthusiast",
+        "sf_mapping": "Lifestyle__c"
+      },
+      {
+        "name": "Locality",
+        "example": "San Francisco",
+        "sf_mapping": "Locality__c"
+      },
+      {
+        "name": "Location",
+        "example": "San Francisco, CA",
+        "sf_mapping": "Location__c"
+      },
+      {
+        "name": "Location Details",
+        "example": " {city: San Francisco, state: CA}",
+        "sf_mapping": "LocationDetails__c"
+      },
+      {
+        "name": "Lon",
+        "example": "-122.4194",
+        "sf_mapping": "Lon__c"
+      },
+      {
+        "name": "Middle Name",
+        "example": "Marie",
+        "sf_mapping": "MiddleName__c"
+      },
+      {
+        "name": "Msa",
+        "example": "San Francisco-Oakland-Berkeley, CA",
+        "sf_mapping": "Msa__c"
+      },
+      {
+        "name": "Personal Email",
+        "example": "john.doe@gmail.com",
+        "sf_mapping": "PersonalEmail__c"
+      },
+      {
+        "name": "Personal Phone",
+        "example": "+1-555-123-4567",
+        "sf_mapping": "PersonalPhone__c"
+      },
+      {
+        "name": "Physical Attributes",
+        "example": "5'10''",
+        "sf_mapping": "PhysicalAttributes__c"
+      },
+      {
+        "name": "Platform",
+        "example": "Mobile",
+        "sf_mapping": "Platform__c"
+      },
+      {
+        "name": "Political Affinities",
+        "example": "Liberal",
+        "sf_mapping": "PoliticalAffinities__c"
+      },
+      {
+        "name": "Prefix",
+        "example": "Dr.",
+        "sf_mapping": "Prefix__c"
+      },
+      {
+        "name": "Professional Email",
+        "example": "jane.doe@company.com",
+        "sf_mapping": "ProfessionalEmail__c"
+      },
+      {
+        "name": "Raw",
+        "example": "San Francisco Bay Area",
+        "sf_mapping": "Raw__c"
+      },
+      {
+        "name": "Religion",
+        "example": "Hindu",
+        "sf_mapping": "Religion__c"
+      },
+      {
+        "name": "Twitter Id of Contact",
+        "example": "@johndoe",
+        "sf_mapping": "TwitterId__c"
+      },
+      {
+        "name": "Youtube Id",
+        "example": "youtube.com/user/janedoe",
+        "sf_mapping": "YoutubeId__c"
+      }
+    ],
+
+    "Professional": [
+      {
+        "name": "Age of File",
+        "example": "120 months",
+        "sf_mapping": "Age__c"
+      },
+      {
+        "name": "Career Changes",
+        "example": "Recently switched from marketing to sales",
+        "sf_mapping": "Career__c"
+      },
+      {
+        "name": "Connections",
+        "example": "500+",
+        "sf_mapping": "Connection__c"
+      },
+      {
+        "name": "Court Actions",
+        "example": "2",
+        "sf_mapping": "CourtAction__c"
+      },
+      {
+        "name": "Court Actions Last 12 Months",
+        "example": "1",
+        "sf_mapping": "CourtActionLast__c"
+      },
+      {
+        "name": "Current Bankruptcy Status",
+        "example": "Discharged",
+        "sf_mapping": "Bankruptcy__c"
+      },
+      {
+        "name": "Current Job",
+        "example": "Software Engineer at TechCorp",
+        "sf_mapping": "CurrentJob__c"
+      },
+      {
+        "name": "Date of birth",
+        "example": "1985-08-25",
+        "sf_mapping": "DOB__c"
+      },
+      {
+        "name": "Education History",
+        "example": "B.Sc. in Computer Science from University of Toronto",
+        "sf_mapping": "EduHistory__c"
+      },
+      {
+        "name": "Education.degree",
+        "example": "Bachelor of Science",
+        "sf_mapping": "EduDegree__c"
+      },
+      {
+        "name": "Education.ended At",
+        "example": "01/05/2020",
+        "sf_mapping": "EduEnded__c"
+      },
+      {
+        "name": "Education.field",
+        "example": "Computer Science",
+        "sf_mapping": "EduField__c"
+      },
+      {
+        "name": "Education.school",
+        "example": " Stanford University",
+        "sf_mapping": "EduSchool__c"
+      },
+      {
+        "name": "Education.started At",
+        "example": "HQ",
+        "sf_mapping": "LocationTag__c"
+      },
+      {
+        "name": "location_tag",
+        "example": "01/09/2016",
+        "sf_mapping": "EduStart__c"
+      },
+      {
+        "name": "Emails.deliverable",
+        "example": "TRUE",
+        "sf_mapping": "EmailDeveliverable__c"
+      },
+      {
+        "name": "Estimated country of origin",
+        "example": "United States",
+        "sf_mapping": "EstimateCountry__c"
+      },
+      {
+        "name": "Estimated primary language",
+        "example": "English",
+        "sf_mapping": "EstimateLanguage__c"
+      },
+      {
+        "name": "Family.estimated education level",
+        "example": "Bachelor's Degree",
+        "sf_mapping": "EstimateFamilyEdu__c"
+      },
+      {
+        "name": "Family.estimated income",
+        "example": "$95,000",
+        "sf_mapping": "EstimateFamilyIncome__c"
+      },
+      {
+        "name": "Family.home owner",
+        "example": "TRUE",
+        "sf_mapping": "EstimateHoseOwner__c"
+      },
+      {
+        "name": "Highest Education",
+        "example": "Ph.D. in Physics",
+        "sf_mapping": "HighestEdu__c"
+      },
+      {
+        "name": "Job History",
+        "example": "Worked at XYZ Corp from 2015-2020",
+        "sf_mapping": "JobHistory__c"
+      },
+      {
+        "name": "Job Role",
+        "example": "Data Analyst",
+        "sf_mapping": "JobRole__c"
+      },
+      {
+        "name": "Job titles count",
+        "example": "3",
+        "sf_mapping": "JobTitleCount__c"
+      },
+      {
+        "name": "Jobs.company Tenure",
+        "example": "36",
+        "sf_mapping": "JobsTenure__c"
+      },
+      {
+        "name": "Jobs.duration",
+        "example": "24",
+        "sf_mapping": "JobDuration__c"
+      },
+
+      {
+        "name": "Jobs.email Status",
+        "example": "Active",
+        "sf_mapping": "JobEmail__c"
+      },
+      {
+        "name": "Jobs.ended At",
+        "example": "2024-12-01",
+        "sf_mapping": "JobEnded__c"
+      },
+      {
+        "name": "Jobs.ended at Year Only",
+        "example": "TRUE",
+        "sf_mapping": "JobEndYear__c"
+      },
+      {
+        "name": "Jobs.is First at Company",
+        "example": "FALSE",
+        "sf_mapping": "JobAtFirst__c"
+      },
+      {
+        "name": "Jobs.is Last at Company",
+        "example": "TRUE",
+        "sf_mapping": "JobAtLast__c"
+      },
+      {
+        "name": "Jobs.started At",
+        "example": "2022-12-01",
+        "sf_mapping": "JobAtStart__c"
+      },
+      {
+        "name": "Jobs.started at Year Only",
+        "example": "FALSE",
+        "sf_mapping": "JobStartYear__c"
+      },
+      {
+        "name": "Mapped contact id",
+        "example": "AXLE-00123",
+        "sf_mapping": "MapContact__c"
+      },
+      {
+        "name": "Max Limit Decrease in Last 12 Months on Revolving Accounts",
+        "example": "$3,000 ",
+        "sf_mapping": "MaxLimit__c"
+      },
+      {
+        "name": "Max Limit Decrease in Last 6 Months on Revolving Accounts",
+        "example": "$1,000 ",
+        "sf_mapping": "MaxLimit__c"
+      },
+      {
+        "name": "Max Limit Increase in Last 12 Months on Revolving Accounts",
+        "example": "$5,000 ",
+        "sf_mapping": "MaxLimitDec__c"
+      },
+      {
+        "name": "locationMax Limit Increase in Last 6 Months on Revolving Accounts_tag",
+        "example": "$2,000 ",
+        "sf_mapping": "MaxLimitDec__c"
+      },
+      {
+        "name": "Previous-1 Employee Count",
+        "example": "500-1000",
+        "sf_mapping": "PervEmploy__c"
+      },
+      {
+        "name": "Previous-1 Industry",
+        "example": "Technology",
+        "sf_mapping": "PrevIndustry__c"
+      },
+      {
+        "name": "Previous-2 Company",
+        "example": "Acme Corp",
+        "sf_mapping": "PrevComp__c"
+      },
+      {
+        "name": "Previous-2 Company Domain",
+        "example": "http://acmecorp.com",
+        "sf_mapping": "PrevDomain__c"
+      },
+      {
+        "name": "Previous-2 Company Linkedin",
+        "example": "http://linkedin.com/company/acme-corp",
+        "sf_mapping": "PrevCompLinkedin__c"
+      },
+      {
+        "name": "Previous-2 Email",
+        "example": "Previous-2 Email",
+        "sf_mapping": "PrevEmail__c"
+      }
+      ,
+      {
+        "name": "Previous-2 Employee Count",
+        "example": "2000+",
+        "sf_mapping": "PrevEmployment__c"
+      }
+      ,
+      {
+        "name": "Previous-2 End Date",
+        "example": "44531",
+        "sf_mapping": "PrevEndDate__c"
+      },
+      {
+        "name": "Previous-2 Function",
+        "example": "Engineering",
+        "sf_mapping": "PrevFunction__c"
+      },
+      {
+        "name": "Previous-2 Industry",
+        "example": "Financial Service",
+        "sf_mapping": "PrevIndustry__c"
+      },
+      {
+        "name": "Previous-2 Job Title",
+        "example": "Senior Software Engineer",
+        "sf_mapping": "PrevJobTitle__c"
+      },
+      {
+        "name": "Previous-2 Level",
+        "example": "Individual Contributor",
+        "sf_mapping": "PrevLevel__c"
+      },
+      {
+        "name": "Previous-2 Start Date",
+        "example": "43617",
+        "sf_mapping": "PrevStartDate__c"
+      },
+      {
+        "name": "Time Since Earliest Reported Date",
+        "example": "60 months",
+        "sf_mapping": "TimeSinceEarliest__c"
+      },
+      {
+        "name": "Time Since Most Recent - Active Defaults - Housing Loan",
+        "example": "365 days",
+        "sf_mapping": "TimeSinceHousingLoan__c"
+      },
+      {
+        "name": "Time Since Most Recent - Active Defaults - Instalment",
+        "example": "90 days",
+        "sf_mapping": "TimeSinceInstalment__c"
+      },
+      {
+        "name": "Time Since Most Recent - Active Defaults - Revolving",
+        "example": "180 days",
+        "sf_mapping": "TimeSinceRevolving__c"
+      },
+      {
+        "name": "Time Since Most Recent - Active Defaults - Telco/Utilities",
+        "example": "730 days",
+        "sf_mapping": "TimeSinceTelco__c"
+      },
+      {
+        "name": "Time Since Most Recent - Active Defaults - Total",
+        "example": "90 days",
+        "sf_mapping": "TimeSinceTotal__c"
+      },
+      {
+        "name": "Time Since Most Recent - Active Defaults - Banking and Finance",
+        "example": "45 days",
+        "sf_mapping": "TimeSinceBanking__c"
+      },
+      {
+        "name": "Serious Credit Infringements",
+        "example": "1",
+        "sf_mapping": "SeriousCredit__c"
+      },
+      {
+        "name": "Skill",
+        "example": "Python, Data Analysis",
+        "sf_mapping": "Skill__c"
+      },
+      {
+        "name": "Time Since Most Recent - Bankruptcies Act Actions",
+        "example": "36 months",
+        "sf_mapping": "TimeSinceBankruptcy__c"
+      },
+      {
+        "name": "Time Since Most Recent - Court Actions",
+        "example": "24 months",
+        "sf_mapping": "TimeSinceCourt__c"
+      },
+      {
+        "name": "Time Since Most Recent - Serious Credit Infringements",
+        "example": "180 days",
+        "sf_mapping": "TimeSinceSeriousCredit__c"
+      },
+      {
+        "name": "Accounts Closed in Last 12 Months",
+        "example": "10",
+        "sf_mapping": "AccountsClosed12__c"
+      },
+      {
+        "name": "Accounts Closed in Last 12 Months - 3+",
+        "example": "6",
+        "sf_mapping": "AccountsClosed12Plus__c"
+      },
+      {
+        "name": "Accounts Closed in Last 12 Months - up to Date",
+        "example": "8",
+        "sf_mapping": "AccountsClosed12UpToDate__c"
+      },
+      {
+        "name": "Accounts Closed in Last 24 Months - 3+",
+        "example": "8",
+        "sf_mapping": "AccountsClosed24Plus__c"
+      },
+      {
+        "name": "Accounts Closed in Last 24 Months - up to Date",
+        "example": "12",
+        "sf_mapping": "AccountsClosed24UpToDate__c"
+      },
+      {
+        "name": "Accounts Closed in Last 3 Months",
+        "example": "5",
+        "sf_mapping": "AccountsClosed3__c"
+      },
+      {
+        "name": "Accounts Closed in Last 3 Months - 3+",
+        "example": "2",
+        "sf_mapping": "AccountsClosed3Plus__c"
+      },
+      {
+        "name": "Accounts Closed in Last 3 Months - up to Date",
+        "example": "3",
+        "sf_mapping": "AccountsClosed3UpToDate__c"
+      },
+      {
+        "name": "Accounts Closed in Last 36 Months",
+        "example": "20",
+        "sf_mapping": "AccountsClosed36__c"
+      },
+      {
+        "name": "Accounts Closed in Last 6 Months",
+        "example": "8",
+        "sf_mapping": "AccountsClosed6__c"
+      },
+      {
+        "name": "Accounts Closed in Last 6 Months - 3+",
+        "example": "4",
+        "sf_mapping": "AccountsClosed6Plus__c"
+      },
+      {
+        "name": "Accounts Closed in Last 6 Months - up to Date",
+        "example": "5",
+        "sf_mapping": "AccountsClosed6UpToDate__c"
+      },
+      {
+        "name": "Accounts Closed in Last Month",
+        "example": "2",
+        "sf_mapping": "AccountsClosedLastMonth__c"
+      },
+      {
+        "name": "Accounts Closed in Last Month - 3+",
+        "example": "1",
+        "sf_mapping": "AccountsClosedLastMonthPlus__c"
+      },
+      {
+        "name": "Accounts Closed in Last Month - up to Date",
+        "example": "1",
+        "sf_mapping": "AccountsClosedLastMonthUpToDate__c"
+      },
+      {
+        "name": "Accounts Opened in Last 12 Months - up to Date",
+        "example": "6",
+        "sf_mapping": "AccountsOpened12UpToDate__c"
+      },
+      {
+        "name": "Accounts Opened in Last 24 Months - up to Date",
+        "example": "10",
+        "sf_mapping": "AccountsOpened24UpToDate__c"
+      },
+      {
+        "name": "Accounts Opened in Last 3 Months - up to Date",
+        "example": "2",
+        "sf_mapping": "AccountsOpened3UpToDate__c"
+      },
+      {
+        "name": "Accounts Opened in Last 6 Months - up to Date",
+        "example": "4",
+        "sf_mapping": "AccountsOpened6UpToDate__c"
+      },
+      {
+        "name": "Accounts Opened in Last Month - up to Date",
+        "example": "1",
+        "sf_mapping": "AccountsOpenedLastMonthUpToDate__c"
+      },
+      {
+        "name": "Accounts Status 3+ in the Last 12 Months",
+        "example": "5",
+        "sf_mapping": "AccountsStatus12Plus__c"
+      },
+      {
+        "name": "Accounts Status 3+ in the Last 24 Months",
+        "example": "8",
+        "sf_mapping": "AccountsStatus24Plus__c"
+      },
+      {
+        "name": "Accounts Status 3+ in the Last 3 Months",
+        "example": "2",
+        "sf_mapping": "AccountsStatus3Plus__c"
+      },
+      {
+        "name": "Accounts Status 3+ in the Last 6 Months",
+        "example": "3",
+        "sf_mapping": "AccountsStatus6Plus__c"
+      },
+      {
+        "name": "Active Defaults - Banking and Finance",
+        "example": "1",
+        "sf_mapping": "ActiveDefaultsBanking__c"
+      },
+      {
+        "name": "Active Defaults - Housing Loan",
+        "example": "1",
+        "sf_mapping": "ActiveDefaultsHousing__c"
+      },
+      {
+        "name": "Active Defaults - Instalment",
+        "example": "2",
+        "sf_mapping": "ActiveDefaultsInstalment__c"
+      },
+      {
+        "name": "Active Defaults - Revolving",
+        "example": "2",
+        "sf_mapping": "ActiveDefaultsRevolving__c"
+      },
+      {
+        "name": "Active Defaults - Telco/Utilities",
+        "example": "1",
+        "sf_mapping": "ActiveDefaultsTelco__c"
+      },
+      {
+        "name": "Active Defaults - Total",
+        "example": "3",
+        "sf_mapping": "ActiveDefaultsTotal__c"
+      },
+      {
+        "name": "Adverse Information on File",
+        "example": "Y",
+        "sf_mapping": "AdverseInfo__c"
+      },
+      {
+        "name": "Worst Bankruptcy Status",
+        "example": "Filed",
+        "sf_mapping": "WorstBankruptcy__c"
+      },
+      {
+        "name": "Worst Current Status of All Accounts Last 1 Month",
+        "example": "60 Days Late",
+        "sf_mapping": "WorstStatusLastMonth__c"
+      },
+      {
+        "name": "Worst Status",
+        "example": "Default",
+        "sf_mapping": "WorstStatus__c"
+      },
+      {
+        "name": "Worst Status - Banking and Finance Cods",
+        "example": "90+ Days Late",
+        "sf_mapping": "WorstStatusBanking__c"
+      },
+      {
+        "name": "Worst Status - Housing Loan",
+        "example": "Default",
+        "sf_mapping": "WorstStatusHousing__c"
+      },
+      {
+        "name": "Worst Status of All Accounts Last 12 Months",
+        "example": "Default",
+        "sf_mapping": "WorstStatus12Months__c"
+      },
+      {
+        "name": "Worst Status of All Accounts Last 24 Months",
+        "example": "Bankruptcy",
+        "sf_mapping": "WorstStatus24Months__c"
+      },
+      {
+        "name": "Worst Status of All Accounts Last 3 Months",
+        "example": "90 Days Late",
+        "sf_mapping": "WorstStatus3Months__c"
+      },
+      {
+        "name": "Worst Status of All Accounts Last 6 Months",
+        "example": "Default",
+        "sf_mapping": "WorstStatus6Months__c"
+      }
+    ],
+
+
+    "Life Events": [
+      {
+        "name": "Vehicle-related Events",
+        "example": "Purchased a new car in 2021",
+        "sf_mapping": "Vechicle__c"
+      },
+
+      {
+        "name": "Travel and Relocation",
+        "example": "Relocated to New York in 2022",
+        "sf_mapping": "Travel__c"
+      },
+      {
+        "name" : "Professional Achievements and Milestones",
+            "example": "Promoted to VP in 2021",
+        "sf_mapping": "ProfessionalAchievements__c"
+      }
+      ,
+      {
+        "name" : "Personal Achievements and Milestones",
+            "example": "Published a book in 2020",
+        "sf_mapping": "PersonalAchievements__c"
+      }
+      ,
+      {
+        "name" : "Lifestyle Changes",
+            "example": "Adopted a vegan lifestyle in 2021",
+        "sf_mapping": "LifestyleChanges__c"
+      },
+      {
+        "name" : "Home-related Events",
+            "example": "Bought a house in 2021",
+        "sf_mapping": "Home-Related__c"
+      }
+      ,
+      {
+        "name" : "Health and Wellness Events",
+            "example": "Completed a marathon in 2023",
+        "sf_mapping": "Health-Wellness__c"
+      }
+      ,
+      {
+        "name" : "Financial Milestones",
+            "example": "Paid off student loans in 2020",
+        "sf_mapping": "FinancialMilestones__c"
+      }
+      ,
+      {
+        "name" : "Family Changes",
+            "example": "Welcomed a child in 2021",
+        "sf_mapping": "FamilyChanges__c"
+      }
+      ,
+      {
+        "name" : "End-of-life Planning",
+            "example": "Created a living will in 2023",
+        "sf_mapping": "EndOfLife__c"
+      },
+
+      {
+        "name" : "Legal Status Changes",
+            "example": "Obtained U.S. citizenship in 2022",
+        "sf_mapping": "Legal__c"
+      }
+
+   
+     
+    ],
+    "Personal": [
+      {
+        "name": "Home.phones",
+        "example": "[+1-123-456-7890, +1-987-654-3210]",
+        "sf_mapping": "Homephone__c"
+      },
+      {
+        "name": "Home.postal code",
+        "example": "94103",
+        "sf_mapping": "HomePostal__c"
+      },
+      {
+        "name": "Home.state",
+        "example": "CA (California)",
+        "sf_mapping": "HomeState__c"
+      },
+      {
+        "name": "Home.street",
+        "example": "123 Elm Street, Apt 4B",
+        "sf_mapping": "HomeStreet__c"
+      },
+      {
+        "name": "Interests",
+        "example": "Baseball, Cars, Business",
+        "sf_mapping": "Intrests__c"
+      }
+    ]
+
+
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "Snowflake": ["Database", "Schema", "Table", "Warehouse"],
+  "Salesforce": ["Lead", "Contact", "Account"],
+  "HubSpot": ["Contact", "Company", "Deal", "Lead", "Ticket"],
+  "Google Analytics": ["User", "Session", "Event", "Goal", "Audience"],
+  "Microsoft Dynamics": ["Lead", "Contact", "Account", "Opportunity", "Case"],
+  "Marketo": ["Lead", "Person", "Account", "Opportunity", "Program"]
+}

@@ -1,0 +1,368 @@
+tags:
+  - name: Users
+    description: User management and authentication
+
+paths:
+  /users/login:
+    post:
+      summary: User login with email and password
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+      responses:
+        200:
+          description: Login successful
+        401:
+          description: Invalid credentials
+
+  /users/loginJWT:
+    post:
+      summary: User login with JWT authentication
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+      responses:
+        200:
+          description: JWT token generated successfully
+
+  /users/register:
+    post:
+      summary: Register a new user
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - username
+                - email
+                - password
+                - organization_name
+                - organization_domain
+                - name
+              properties:
+                username:
+                  type: string
+                email:
+                  type: string
+                password:
+                  type: string
+                organization_name:
+                  type: string
+                organization_domain:
+                  type: string
+                name:
+                  type: string
+                redirectPath:
+                  type: string
+                app:
+                  type: string
+                role:
+                  type: string
+      responses:
+        200:
+          description: Registration successful
+
+  /users/googleRegister:
+    post:
+      summary: Register/Login with Google
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - googleID
+                - email
+              properties:
+                googleID:
+                  type: string
+                username:
+                  type: string
+                email:
+                  type: string
+                organization_name:
+                  type: string
+                organization_domain:
+                  type: string
+                name:
+                  type: string
+      responses:
+        200:
+          description: Google authentication successful
+
+  /users/googleRegisterJWT:
+    post:
+      summary: Register/Login with Google using JWT
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - googleID
+                - email
+              properties:
+                googleID:
+                  type: string
+                username:
+                  type: string
+                email:
+                  type: string
+                organization_name:
+                  type: string
+                organization_domain:
+                  type: string
+                name:
+                  type: string
+                app:
+                  type: string
+                role:
+                  type: string
+      responses:
+        200:
+          description: JWT token generated successfully
+
+  /users/verifyUser:
+    post:
+      summary: Verify user email
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - verification_code
+                - user_id
+              properties:
+                verification_code:
+                  type: string
+                user_id:
+                  type: string
+                app:
+                  type: string
+      responses:
+        200:
+          description: User verified successfully
+
+  /users/forgotPassword:
+    post:
+      summary: Request password reset
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+              properties:
+                email:
+                  type: string
+      responses:
+        200:
+          description: Password reset email sent
+
+  /users/resetPassword:
+    post:
+      summary: Reset password
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - reset_code
+                - user_id
+                - password
+              properties:
+                reset_code:
+                  type: string
+                user_id:
+                  type: string
+                password:
+                  type: string
+      responses:
+        200:
+          description: Password reset successful
+
+  /users/changeUserType:
+    post:
+      summary: Change user type to premium
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - userID
+              properties:
+                userID:
+                  type: string
+      responses:
+        200:
+          description: User type updated successfully
+
+  /users/leadsUpdate:
+    post:
+      summary: Send leads update email
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - user_id
+              properties:
+                user_id:
+                  type: string
+      responses:
+        200:
+          description: Leads update email sent successfully
+
+  /users/bioOracleEmailTrigger:
+    post:
+      summary: Trigger BioOracle email
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - user_id
+              properties:
+                user_id:
+                  type: string
+                message:
+                  type: string
+      responses:
+        200:
+          description: BioOracle email sent successfully
+
+  /users/userStatus:
+    post:
+      summary: Check user status
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - userid
+              properties:
+                userid:
+                  type: string
+      responses:
+        200:
+          description: User status retrieved successfully
+
+  /users/sendChatReportTrigger:
+    post:
+      summary: Send chat report email
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - receiverEmails
+                - senderName
+                - message
+              properties:
+                receiverEmails:
+                  type: array
+                  items:
+                    type: string
+                senderName:
+                  type: string
+                message:
+                  type: string
+      responses:
+        200:
+          description: Chat report email sent successfully
+
+  /users/enrichmentUpdate:
+    post:
+      summary: Send enrichment update email
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - user_id
+                - session_id
+              properties:
+                user_id:
+                  type: string
+                session_id:
+                  type: string
+      responses:
+        200:
+          description: Enrichment update email sent successfully
+
+  /users/getInviteData:
+    post:
+      summary: Get invitation data
+      tags: [Users]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - invitation_id
+              properties:
+                invitation_id:
+                  type: string
+      responses:
+        200:
+          description: Invitation data retrieved successfully

@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Sensitive credentials and config files
+backend/connection/*.json
+backend/connection/s3config.js
+backend/cloudWatch.js
+backend/environments/environment.js
+backend/controllers/slack_controller.js
+backend/controllers/amariFetch.js
+backend/controllers/audience_controller.js
+backend/controllers/sendMessageSlack.js
+backend/controllers/freemium_controller.js
+backend/routes/intOAuth.js
+backend/middlewares/adminDashboard.js
+backend/middlewares/icpBuilding.js
+backend/middlewares/panda_nlpFetch.js
+client_v4/src/pages/Integration/Integration.jsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache
+.stylelintcache
+
+# Docker
+*.dockerignore
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Misc
+*.pem
+*.key
+.pnp
+.pnp.js

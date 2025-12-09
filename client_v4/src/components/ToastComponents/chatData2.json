@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Fall",
+    "google": 900,
+    "yelp": 200
+  },
+  {
+    "label": "Spring",
+    "google": 1700,
+    "yelp": 400
+  },
+  {
+    "label": "Summer",
+    "google": 2200,
+    "yelp": 300
+  },
+  {
+    "label": "Winter",
+    "google": 900,
+    "yelp": 250
+  }
+]

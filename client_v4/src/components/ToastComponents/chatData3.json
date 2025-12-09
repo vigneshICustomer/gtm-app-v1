@@ -1,0 +1,38 @@
+[
+  {
+    "type": "Bakery",
+    "number": 25
+  },
+  {
+    "type": "Coffehouse",
+    "number": 22
+  },
+  {
+    "type": "Taqueria",
+    "number": 12
+  },
+  {
+    "type": "Fine Dining",
+    "number": 12
+  },
+  {
+    "type": "Fast Food",
+    "number": 10
+  },
+  {
+    "type": "Ice Cream/Dessert",
+    "number": 7
+  },
+  {
+    "type": "Asian Cuisine",
+    "number": 10
+  },
+  {
+    "type": "Sandwiches/Grill",
+    "number": 21
+  },
+  {
+    "type": "Greek Cuisine",
+    "number": 2
+  }
+]

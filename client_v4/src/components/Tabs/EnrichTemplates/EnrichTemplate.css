@@ -1,0 +1,16 @@
+.custom-table .ant-table-cell {
+    border: 1px solid #d9d9d9;
+    /* Border color */
+    padding: 16px;
+    /* Padding */
+}
+
+.custom-table .ant-table-thead>tr>th {
+    padding: 16px;
+    /* Padding for table headers */
+}
+
+.custom-table .ant-table-tbody>tr>td {
+    padding: 32px;
+    /* Padding for table body */
+}

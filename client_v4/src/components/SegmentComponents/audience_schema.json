@@ -1,0 +1,128 @@
+{
+    "input_id": "uai01126985019",
+    "input_name": "CaciInternationalInc",
+    "ic_accountid": "uai01126985019",
+    "account_name": "Caci International Inc",
+    "account_url": "www.caci.com",
+    "account_addressstreet": "1100 N Glebe Rd",
+    "account_addresscity": "Arlington",
+    "account_addressstate": "Virginia",
+    "account_addresszip": "703",
+    "account_country": "United States",
+    "account_continent": "AMER",
+    "account_countrycode": "US",
+    "account_continentcode": "NA",
+    "account_industry": "Aerospace & Defense",
+    "account_subindustry": "Aerospace & Defense",
+    "gics_code": "201010",
+    "account_size": "Enterprise",
+    "account_linkedin": null,
+    "account_phone": "+1 7038417800",
+    "account_revenue": "$1B-$10B",
+    "account_employees": "1000+",
+    "sic_code": "3761",
+    "naics_code": "336414",
+    "technographic": {
+        "technographic": [
+            "AddThis", "Adestra", "Adobe Shockwave", "Akamai (Unspecified Product)", "SOASTA",
+            "Amazon AWS", "Amazon CloudFront", "Amazon EC2", "Amazon Route 53", "Amazon Web Hosting",
+            "AngularJS", "Citrix (Unspecified Product)", "Citrix NetScaler", "CloudFlare CDN",
+            "Comodo UserTrust", "CoreIMS", "Crazy Egg", "Cvent", "DNS Made Easy", "Facebook Widget",
+            "Facebook-for-Websites", "Fiorano", "Ajax", "JavaScript", "GoDaddy Hosting", "Google",
+            "Google Ad Manager", "Google AdSense", "Google Analytics", "Google Font API", "Google G Suite",
+            "Google Maps", "Google Tag Manager", "reCAPTCHA", "Influenster", "iRise", "Ivalua", "JIDE",
+            "Joomla!", "JW Player", "Bizo", "Mailchimp", "Marketo", "Micro Focus (Unspecified Product)",
+            "Micro Focus Solutions Business Manager", "ASP.NET", "Azure DNS", "Microsoft Exchange Server",
+            "Microsoft IIS", "Microsoft Office", "Microsoft Office 365", "Windows Live Writer",
+            "MooTools", "New Relic", "CentOS", "Debian", "Drupal", "nginx", "Oracle Commerce", "Parallels",
+            "Parallels Plesk", "Perforce", "SailPoint (Unspecified Product)", "Symantec (Unspecified Product)",
+            "Telligent Community", "Apache (Unspecified Product)", "Apache HTTP Server", "jQuery",
+            "PHP", "Nivo Slider", "Twitter Tweet Button", "Varnish", "VersionOne", "Vimeo", "WordPress",
+            "Workday", "HTML", "YouTube"
+        ]
+    },
+    "location_tag": "Main",
+    "signal_score": {
+        "matched_signals": [],
+        "overall_fit_score": 72.72727272727273,
+        "tier": "C"
+    },
+    "tier": "C",
+    "overall_fit": "73",
+    "signal": [
+        {
+            "website": "www.caci.com"
+        },
+        {
+            "validation_status": "valid"
+        },
+        [
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "Firmographics",
+                "signal": {
+                    "account_industry": "IT Services",
+                    "account_subindustry": "IT Consulting & Other Services",
+                    "sic_code": 7379,
+                    "gics_code": 451020,
+                    "naics_code": 518210
+                }
+            }
+        ],
+        [
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "Firmographics",
+                "signal": {
+                    "account_employees": "1000+",
+                    "account_size": "Enterprise"
+                }
+            }
+        ],
+        [
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "Firmographics",
+                "signal": {
+                    "founding_year": null
+                }
+            }
+        ],
+        [
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "GTM & Customer Engagement",
+                "signal": {
+                    "linkedin_followers": "230475"
+                }
+            }
+        ],
+        [
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "GTM & Customer Engagement",
+                "signal": {
+                    "category_traffic_rank": "587"
+                }
+            }
+        ],
+        [
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "GTM & Customer Engagement",
+                "signal": "Partners"
+            },
+            {
+                "ic_category": "Profile",
+                "ic_sub_category": "GTM & Customer Engagement",
+                "signal": "Events"
+            }
+        ],
+        {
+            "linkedin": "http://www.linkedin.com/company/caci-international-inc",
+            "twitter": "https://twitter.com/CACIIntl",
+            "facebook": "https://www.facebook.com/CACIIntl",
+            "instagram": "https://www.instagram.com/caciintl"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+.left-resize-handle {
+  width: 3px;
+  background-color: #e9edf1;
+  height: 90%;
+  cursor: col-resize;
+  position: absolute;
+  top: 8%;
+  right: 315px;
+  bottom: 0;
+  z-index: 1;
+  border-radius: 50%;
+}

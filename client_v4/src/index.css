@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*:not(.nodes-in-canvas *) {
+  font-family: "Avenir", sans-serif;
+}
+
+.nodes-in-canvas,
+.nodes-in-canvas * {
+  font-family: "Inter", sans-serif !important;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.h4_Medium {
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 28px; /* 140% */
+}
+
+.h3_Medium {
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 32px; /* 133.333% */
+}
+
+.h5_Medium {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+}
+
+.h5_Regular {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+}
+
+.body_Regular {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 22px; /* 157.143% */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}

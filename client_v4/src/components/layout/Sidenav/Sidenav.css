@@ -1,0 +1,23 @@
+.selectedMenu{
+  /* background-color: rgb(215, 93, 61, 0.8) !important; */
+  /* background-color: #8EA9D0 !important; */
+  border-bottom: 4px solid #E07E65 !important;
+  padding-bottom: 4px !important;
+}
+.green-circle {
+  width: 10px;
+  height: 10px;
+  background-color: green;
+  border-radius: 50%;
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+

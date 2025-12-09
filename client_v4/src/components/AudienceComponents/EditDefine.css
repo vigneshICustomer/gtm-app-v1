@@ -1,0 +1,64 @@
+.edit-define-label {
+    @apply text-sm font-medium text-gray-700 mb-3;
+}
+
+.edit-define-select {
+    @apply min-w-[250px] max-w-[400px];
+}
+
+.edit-define-select .ant-select-selector {
+    @apply rounded-lg !important;
+    @apply border-gray-200 !important;
+    @apply hover:border-primary/60 !important;
+    @apply transition-all duration-200 !important;
+}
+
+.edit-define-select.ant-select-focused .ant-select-selector {
+    @apply border-primary !important;
+    @apply shadow-sm !important;
+}
+
+.edit-define-select .ant-select-selection-item {
+    @apply bg-primary/10 !important;
+    @apply text-primary !important;
+    @apply rounded-md !important;
+}
+
+.edit-define-select .ant-select-selection-item-remove {
+    @apply text-primary/60 !important;
+    @apply hover:text-primary !important;
+}
+
+.edit-define-keywords {
+    @apply min-w-[250px] max-w-[400px];
+}
+
+.edit-define-keywords .css-13cymwt-control {
+    @apply transition-all duration-200;
+    @apply hover:border-primary/60;
+}
+
+.edit-define-keywords .css-13cymwt-control:focus-within {
+    @apply border-primary;
+    @apply shadow-sm;
+}
+
+.edit-define-keywords .css-1p3m7a8-multiValue {
+    @apply bg-primary/10;
+    @apply text-primary;
+    @apply rounded-md;
+}
+
+.edit-define-keywords .css-1p3m7a8-multiValue .css-12a83d4-MultiValueRemove {
+    @apply text-primary/60;
+    @apply hover:text-primary;
+    @apply hover:bg-transparent;
+}
+
+.edit-define-form-item {
+    @apply space-y-3;
+}
+
+.edit-define-form {
+    @apply grid gap-5 p-3;
+}

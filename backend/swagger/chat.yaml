@@ -1,0 +1,783 @@
+tags:
+  - name: Chat
+    description: Chat functionality including messaging, file operations, and email services
+
+components:
+  responses:
+    UnauthorizedError:
+      description: Unauthorized access or invalid request
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Unauthorized access or invalid credentials
+
+    NotFoundError:
+      description: Requested resource not found
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Resource not found
+
+    ServerError:
+      description: Internal server error
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message:
+                type: string
+                example: Server error, please try again later
+
+paths:
+  /chatAPI/getChatResponse:
+    post:
+      tags: [Chat]
+      summary: Process user query and return response from external API
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  description: The user query to be processed.
+      responses:
+        200:
+          description: Successfully processed the query and returned a response.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    description: Response message from the external API.
+                    example: "Query result from external API"
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/getTalkableResponse:
+    post:
+      tags: [Chat]
+      summary: Process user query and return insights
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                  nullable: true
+                  description: Unique session identifier for tracking chat history.
+                user_id:
+                  type: string
+                  description: Unique user identifier.
+                question:
+                  type: string
+                  description: The query/question asked by the user.
+                organization:
+                  type: string
+                  description: Organization name (e.g., talkable.com, zillasecurity.com).
+      responses:
+        200:
+          description: Successfully processed user query and returned insights.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: success
+                  data:
+                    type: object
+                    description: Response containing insights, metadata, and SQL query details.
+                  session_id:
+                    type: string
+                    description: Updated session ID.
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/getChatHistory:
+    post:
+      tags: [Chat]
+      summary: Retrieve chat history for a user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                user_id:
+                  type: string
+                  description: Unique identifier for the user.
+                session_id:
+                  type: string
+                  nullable: true
+                  description: Session identifier for filtering specific chat history.
+      responses:
+        200:
+          description: Successfully retrieved chat history.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: success
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        chat_name:
+                          type: string
+                        session_id:
+                          type: string
+                        created_date:
+                          type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/ragQuery:
+    post:
+      tags: [Chat]
+      summary: Process a structured query and update chat history
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                user_id:
+                  type: string
+                question:
+                  type: string
+      responses:
+        200:
+          description: Successfully processed query
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  responseData:
+                    type: object
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/addFileSession:
+    post:
+      tags: [Chat]
+      summary: Add a new chat session with a file attachment
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                user_id:
+                  type: string
+                question:
+                  type: string
+                organization:
+                  type: string
+                response:
+                  type: string
+                table:
+                  type: string
+      responses:
+        200:
+          description: Session added successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  message:
+                    type: string
+                  session_id:
+                    type: string
+                  data:
+                    type: object
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/uploadCSVinDB:
+    post:
+      tags: [Chat]
+      summary: Upload CSV data to database
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                data:
+                  type: array
+                  items:
+                    type: object
+      responses:
+        200:
+          description: CSV data uploaded successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/sendMessageToUser:
+    post:
+      tags: [Chat]
+      summary: Send a real-time message to a connected user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                user_id:
+                  type: string
+                message:
+                  type: string
+      responses:
+        200:
+          description: Message sent successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/checkEnrichStatus:
+    post:
+      tags: [Chat]
+      summary: Check if a session's data has been enriched
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved enrichment status
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: array
+                    items:
+                      type: object
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/downloadCSV:
+    post:
+      tags: [Chat]
+      summary: Download table data as CSV
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                table:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved CSV data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: array
+                    items:
+                      type: object
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/startEnrichment:
+    post:
+      tags: [Chat]
+      summary: Start data enrichment process
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                user_id:
+                  type: string
+                message:
+                  type: string
+                schema_to_read:
+                  type: string
+                table_to_read:
+                  type: string
+                schema_to_write:
+                  type: string
+                table_to_write:
+                  type: string
+      responses:
+        200:
+          description: Enrichment process started successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/getGenericResponse:
+    post:
+      tags: [Chat]
+      summary: Get generic response based on user query
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                user_id:
+                  type: string
+                question:
+                  type: string
+                organization:
+                  type: string
+                query_id:
+                  type: string
+                table_name:
+                  type: string
+                schema_name:
+                  type: string
+                llm:
+                  type: string
+                llm_model:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  session_id:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/handleFeedback:
+    post:
+      tags: [Chat]
+      summary: Handle user feedback for a specific chat
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                chat:
+                  type: string
+                feedbackType:
+                  type: boolean
+                user_id:
+                  type: string
+                message:
+                  type: string
+      responses:
+        200:
+          description: Successfully handled feedback
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: array
+                  chat:
+                    type: array
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/getAsyncData:
+    post:
+      tags: [Chat]
+      summary: Retrieve asynchronous data related to a chat session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved async data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/getAsyncDataVanna:
+    post:
+      tags: [Chat]
+      summary: Retrieve asynchronous data for Vanna-related queries
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved Vanna data
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/uploadToS3:
+    post:
+      tags: [Chat]
+      summary: Generate pre-signed URL for S3 upload
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully generated pre-signed URL
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  uploadURL:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/saveFile:
+    post:
+      tags: [Chat]
+      summary: Save file metadata to database
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query_id:
+                  type: string
+                user_id:
+                  type: string
+                url:
+                  type: string
+                file_name:
+                  type: string
+      responses:
+        200:
+          description: File metadata saved successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: array
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/starChat:
+    post:
+      tags: [Chat]
+      summary: Update star status of chat session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                star_value:
+                  type: boolean
+      responses:
+        200:
+          description: Star status updated successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/editChatName:
+    post:
+      tags: [Chat]
+      summary: Update chat session name
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+                chat_name:
+                  type: string
+      responses:
+        200:
+          description: Chat name updated successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/listFiles:
+    post:
+      tags: [Chat]
+      summary: List files associated with a session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                session_id:
+                  type: string
+      responses:
+        200:
+          description: Successfully retrieved file list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  files:
+                    type: array
+                    items:
+                      type: object
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/downloadFiles:
+    post:
+      tags: [Chat]
+      summary: Download files from S3
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                s3_path:
+                  type: string
+      responses:
+        200:
+          description: Successfully downloaded files
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  data:
+                    type: object
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        404:
+          $ref: '#/components/responses/NotFoundError'
+        500:
+          $ref: '#/components/responses/ServerError'
+
+  /chatAPI/sendShareDataEmail:
+    post:
+      tags: [Chat]
+      summary: Send email with query results and attachments
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                receiversEmail:
+                  type: string
+                sendersEmail:
+                  type: string
+                base64Img:
+                  type: string
+                sql_query:
+                  type: string
+      responses:
+        200:
+          description: Email sent successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+        401:
+          $ref: '#/components/responses/UnauthorizedError'
+        500:
+          $ref: '#/components/responses/ServerError'

@@ -1,0 +1,72 @@
+/* Styling for the snack sales table */
+.snack-sales-table .ant-table-thead > tr > th {
+  background-color: #f0f2f5;
+  font-weight: bold;
+  text-align: center;
+}
+
+.snack-sales-table .ant-table-tbody > tr > td {
+  text-align: center;
+}
+
+/* Style for positive values */
+.snack-sales-table .ant-table-tbody > tr > td:nth-child(3),
+.snack-sales-table .ant-table-tbody > tr > td:nth-child(5),
+.snack-sales-table .ant-table-tbody > tr > td:nth-child(7) {
+  color: #28a745;
+}
+
+/* Style for negative values */
+.snack-sales-table .ant-table-tbody > tr > td[class*="negative"] {
+  color: #dc3545;
+}
+
+/* Style for rows with negative change */
+.snack-sales-table .ant-table-tbody > tr.negative-change > td:nth-child(5) {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Style for rows with positive change */
+.snack-sales-table .ant-table-tbody > tr.positive-change > td:nth-child(5) {
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Style for the first row (Total) */
+.snack-sales-table .ant-table-tbody > tr:first-child {
+  font-weight: bold;
+  background-color: #f8f9fa;
+}
+
+/* Style for the Sales $ column */
+.snack-sales-table .ant-table-tbody > tr > td:nth-child(2) {
+  color: #2966BC;
+  font-weight: bold;
+}
+
+/* Style for the % point Change column in the share table */
+.snack-sales-table .ant-table-tbody > tr > td:nth-child(2)[class*="positive"] {
+  color: #28a745;
+}
+
+.snack-sales-table .ant-table-tbody > tr > td:nth-child(2)[class*="negative"] {
+  color: #dc3545;
+}
+
+/* Add highlight to rows on hover */
+.snack-sales-table .ant-table-tbody > tr:hover > td {
+  background-color: #f0f7ff;
+}
+
+/* Add borders to the table */
+.snack-sales-table .ant-table-container {
+  border: 1px solid #e8e8e8;
+}
+
+/* Style for the pie chart container */
+.pie-chart-container {
+  width: 100%;
+  height: 400px;
+  margin: 0 auto;
+}

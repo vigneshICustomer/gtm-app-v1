@@ -1,0 +1,10 @@
+.oGraph {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+}
+
+.oGraph.open {
+  max-height: 2500px;
+  transition: max-height 0.8s ease-in;
+}

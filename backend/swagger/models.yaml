@@ -1,0 +1,295 @@
+openapi: 3.0.0
+info:
+  title: Models API
+  version: 1.0.0
+
+tags:
+  - name: Models
+    x-tagGroups:
+      - name: Models
+        tags:
+          - Models
+          - Schemas
+
+paths:
+  /models:
+    get:
+      tags: [Models]
+      summary: Get all models
+      parameters:
+        - in: query
+          name: page
+          schema:
+            type: integer
+          description: Page number for pagination
+        - in: query
+          name: pageSize
+          schema:
+            type: integer
+          description: Number of items per page
+        - in: query
+          name: search
+          schema:
+            type: string
+          description: Search term for filtering models
+        - in: query
+          name: tenant_id
+          required: true
+          schema:
+            type: string
+          description: Tenant ID
+        - in: query
+          name: type
+          schema:
+            type: string
+          description: Type of models to fetch
+      responses:
+        '200':
+          description: List of models
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ModelsResponse'
+
+  /models/create:
+    post:
+      tags: [Models]
+      summary: Create a new model
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateModelRequest'
+      responses:
+        '200':
+          description: Model created successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SuccessResponse'
+
+  /models/relationships:
+    get:
+      tags: [Models]
+      summary: Get relationships for a model
+      parameters:
+        - in: query
+          name: model_id
+          required: true
+          schema:
+            type: string
+            format: uuid
+          description: UUID of the source model
+      responses:
+        '200':
+          description: List of relationships
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RelationshipsResponse'
+    
+    post:
+      tags: [Models]
+      summary: Create a new relationship
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateRelationshipRequest'
+      responses:
+        '200':
+          description: Relationship created successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CreateRelationshipResponse'
+
+  /models/relationships/{id}:
+    delete:
+      tags: [Models]
+      summary: Delete a relationship
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+          description: UUID of the relationship to delete
+      responses:
+        '200':
+          description: Relationship deleted successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SuccessResponse'
+
+components:
+  schemas:
+    Model:
+      tags: [Models]
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        model:
+          type: string
+        description:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+        tenant_id:
+          type: string
+        primary_key:
+          type: string
+        createdBy:
+          type: string
+        query:
+          type: string
+
+    CreateModelRequest:
+      tags: [Models]
+      type: object
+      required:
+        - name
+        - primaryKey
+        - sqlQuery
+        - tenant_id
+      properties:
+        name:
+          type: string
+        description:
+          type: string
+        primaryKey:
+          type: string
+        sqlQuery:
+          type: string
+        tenant_id:
+          type: string
+
+    ModelsResponse:
+      tags: [Models]
+      type: object
+      properties:
+        success:
+          type: boolean
+        data:
+          type: array
+          items:
+            $ref: '#/components/schemas/Model'
+        pagination:
+          type: object
+          properties:
+            total:
+              type: integer
+            current:
+              type: integer
+            pageSize:
+              type: integer
+
+    CreateRelationshipRequest:
+      tags: [Models]
+      type: object
+      required:
+        - source_model_id
+        - target_model_id
+        - source_column
+        - target_column
+        - relationship_type
+        - alias
+      properties:
+        source_model_id:
+          type: string
+          format: uuid
+        target_model_id:
+          type: string
+          format: uuid
+        source_column:
+          type: string
+        target_column:
+          type: string
+        relationship_type:
+          type: string
+          enum: [one_to_one, one_to_many, many_to_one]
+        alias:
+          type: string
+          pattern: ^[a-zA-Z][a-zA-Z0-9_]*$
+        description:
+          type: string
+
+    RelationshipsResponse:
+      tags: [Models]
+      type: object
+      properties:
+        success:
+          type: boolean
+        data:
+          type: array
+          items:
+            $ref: '#/components/schemas/Relationship'
+
+    CreateRelationshipResponse:
+      tags: [Models]
+      type: object
+      properties:
+        success:
+          type: boolean
+        relationshipId:
+          type: string
+          format: uuid
+        message:
+          type: string
+
+    Relationship:
+      tags: [Models]
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        source_model_id:
+          type: string
+          format: uuid
+        target_model_id:
+          type: string
+          format: uuid
+        source_model_name:
+          type: string
+        target_model_name:
+          type: string
+        source_column:
+          type: string
+        target_column:
+          type: string
+        relationship_type:
+          type: string
+          enum: [one_to_one, one_to_many, many_to_one]
+        alias:
+          type: string
+        description:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+        updated_at:
+          type: string
+          format: date-time
+        status:
+          type: string
+          enum: [active, deleted]
+
+    SuccessResponse:
+      tags: [Models]
+      type: object
+      properties:
+        success:
+          type: boolean
+        message:
+          type: string
